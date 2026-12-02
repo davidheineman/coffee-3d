@@ -1,0 +1,1695 @@
+{
+  "center": {
+    "lat": 37.483637,
+    "lon": -122.2262637
+  },
+  "radius": 80.0,
+  "srs": "EPSG:32610",
+  "extent": [
+    -110.0,
+    -110.0,
+    110.0,
+    110.0
+  ],
+  "elevation_origin_m": 4.07,
+  "terrain": {
+    "min": -0.68,
+    "max": 1.77
+  },
+  "sources": [
+    "OpenStreetMap",
+    "USGS 3DEP CA_CaliforniaGaps_3_B23",
+    "USDA NAIP 2024-05-20"
+  ],
+  "buildings": {
+    "osm_way_159782180": {
+      "name": null,
+      "address": "1001 Main Street",
+      "footprint_m2": 264.1,
+      "height_m": 5.6,
+      "eave_m": 3.4,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9cdb5",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#8a8478"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#b8ae98"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.8,
+          "spacing_m": 3.5,
+          "sill_m": 0.8,
+          "color": "#5d7384",
+          "frame": "#4a4338"
+        },
+        "floors": 1,
+        "floor_height_m": 3.373999952316284,
+        "roof": {
+          "shape": "gable",
+          "color": "#d2d2c5",
+          "pitch_deg": 12.875112739416684,
+          "overhang_m": 0.8
+        },
+        "note": "Low one-storey commercial building on Main Street with stucco walls and storefront-style windows."
+      },
+      "target": false,
+      "lat": 37.483917,
+      "lon": -122.225889
+    },
+    "osm_way_240211421": {
+      "name": null,
+      "address": "1020 Main Street",
+      "footprint_m2": 168.7,
+      "height_m": 8.5,
+      "eave_m": 4.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e0d6c0",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#8c8a85"
+        },
+        "cornice": {
+          "height_m": 0.2,
+          "color": "#f2efe6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.0,
+          "height_m": 1.5,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#566b7a",
+          "frame": "#f4f1e8"
+        },
+        "floors": 2,
+        "floor_height_m": 4.022,
+        "roof": {
+          "shape": "hip",
+          "color": "#807a7b",
+          "pitch_deg": 38.146500526250556,
+          "overhang_m": 0.8
+        },
+        "note": "Two-storey hip-roofed house with light painted siding and white trim."
+      },
+      "target": false,
+      "lat": 37.483568,
+      "lon": -122.226573
+    },
+    "osm_way_240211427": {
+      "name": "Central Bay Community Baptist Church",
+      "address": "1204 Middlefield Road",
+      "footprint_m2": 728.0,
+      "height_m": 11.0,
+      "eave_m": 11.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c7a8",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.8,
+          "color": "#9a9284"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#efe8d8"
+        },
+        "windows": {
+          "type": "arched",
+          "width_m": 1.2,
+          "height_m": 2.8,
+          "spacing_m": 4.0,
+          "sill_m": 1.5,
+          "color": "#4b5f80",
+          "frame": "#efe8d8"
+        },
+        "floors": 2,
+        "floor_height_m": 3.6626666666666665,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b9b9b0",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Tall-walled stucco church with tall arched windows and a flat parapet roof; aerial yellow roof colour is unreliable."
+      },
+      "target": false,
+      "lat": 37.48366,
+      "lon": -122.225487
+    },
+    "osm_way_240211439": {
+      "name": null,
+      "address": "1090 Main Street",
+      "footprint_m2": 913.6,
+      "height_m": 17.2,
+      "eave_m": 16.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d4cfc4",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#8d8a84"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#bdb8ac"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.7,
+          "spacing_m": 3.2,
+          "sill_m": 1.0,
+          "color": "#4f6477",
+          "frame": "#6b675f"
+        },
+        "floors": 5,
+        "floor_height_m": 4.140000004768372,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c9cece",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Large five-storey downtown office or mixed-use block with a plain concrete facade and regular punched windows."
+      },
+      "target": false,
+      "lat": 37.483177,
+      "lon": -122.226378
+    },
+    "osm_way_240211504": {
+      "name": null,
+      "address": "251 Heller Street",
+      "footprint_m2": 1294.8,
+      "height_m": 8.0,
+      "eave_m": 7.5,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#cfcdc4",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#8a8882"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#b0aea6"
+        },
+        "windows": {
+          "type": "ribbon",
+          "width_m": 2.0,
+          "height_m": 1.3,
+          "spacing_m": 3.0,
+          "sill_m": 1.2,
+          "color": "#55697a",
+          "frame": "#58564f"
+        },
+        "floors": 2,
+        "floor_height_m": 3.756000019073486,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cacdca",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Wide low commercial or industrial building with a flat roof and ribbon windows."
+      },
+      "target": false,
+      "lat": 37.483097,
+      "lon": -122.225636
+    },
+    "osm_way_240211588": {
+      "name": null,
+      "address": "410 Maple Street",
+      "footprint_m2": 14.8,
+      "height_m": 8.0,
+      "eave_m": 8.0,
+      "lidar": false,
+      "style": {
+        "walls": {
+          "color": "#b5b2aa",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 0.3,
+          "color": "#8a8882"
+        },
+        "cornice": {
+          "height_m": 0.15,
+          "color": "#9a9890"
+        },
+        "windows": {
+          "type": "none",
+          "width_m": 1.0,
+          "height_m": 1.0,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#55697a",
+          "frame": "#58564f"
+        },
+        "floors": 1,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#9fa2a3",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Tiny utility shed or enclosure with plain concrete walls."
+      },
+      "target": false,
+      "lat": 37.483347,
+      "lon": -122.225738
+    },
+    "osm_way_240211589": {
+      "name": null,
+      "address": "410 Maple Street",
+      "footprint_m2": 109.7,
+      "height_m": 3.3,
+      "eave_m": 3.3,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9b8a0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#8a8478"
+        },
+        "cornice": {
+          "height_m": 0.2,
+          "color": "#a89a84"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.2,
+          "spacing_m": 3.5,
+          "sill_m": 1.0,
+          "color": "#566b7a",
+          "frame": "#4a4338"
+        },
+        "floors": 1,
+        "floor_height_m": 3.3289999237060552,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#9b7363",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Small one-storey flat-roofed stucco outbuilding."
+      },
+      "target": false,
+      "lat": 37.483273,
+      "lon": -122.225614
+    },
+    "osm_way_240211623": {
+      "name": null,
+      "address": "423 Maple Street",
+      "footprint_m2": 977.5,
+      "height_m": 6.7,
+      "eave_m": 4.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d6cdb8",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#8a8478"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#efe8d8"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 1.5,
+          "spacing_m": 4.0,
+          "sill_m": 1.0,
+          "color": "#566b7a",
+          "frame": "#efe8d8"
+        },
+        "floors": 1,
+        "floor_height_m": 4.566000190734863,
+        "roof": {
+          "shape": "hip",
+          "color": "#cccccc",
+          "pitch_deg": 15.226303837283867,
+          "overhang_m": 0.8
+        },
+        "note": "Long low hip-roofed building with stucco walls, likely commercial or institutional."
+      },
+      "target": false,
+      "lat": 37.483413,
+      "lon": -122.225505
+    },
+    "osm_way_240211980": {
+      "name": null,
+      "address": "900 Main Street",
+      "footprint_m2": 1542.3,
+      "height_m": 14.9,
+      "eave_m": 13.7,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c9b0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#8c8576"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#ece4d2"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.5,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#4f6477",
+          "frame": "#f2eee2"
+        },
+        "floors": 4,
+        "floor_height_m": 3.4284999880790714,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c5c1bf",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Four-storey apartment block with warm stucco walls, regular punched windows and a flat parapet roof."
+      },
+      "target": false,
+      "lat": 37.484539,
+      "lon": -122.226402
+    },
+    "osm_way_240211993": {
+      "name": null,
+      "address": "999 Main Street",
+      "footprint_m2": 1036.7,
+      "height_m": 10.1,
+      "eave_m": 9.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d2c8b4",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.8,
+          "color": "#8a8478"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#b9ad96"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.7,
+          "spacing_m": 3.4,
+          "sill_m": 0.9,
+          "color": "#4f6477",
+          "frame": "#5a5346"
+        },
+        "floors": 3,
+        "floor_height_m": 3.282999965031942,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cbcdca",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Three-storey commercial building with stucco facade and evenly spaced punched windows."
+      },
+      "target": false,
+      "lat": 37.484275,
+      "lon": -122.225751
+    },
+    "osm_way_240212005": {
+      "name": "Redwood City Public Library",
+      "address": "1050 Middlefield Road",
+      "footprint_m2": 2617.2,
+      "height_m": 12.8,
+      "eave_m": 11.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c7a6",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#8f7f68"
+        },
+        "cornice": {
+          "height_m": 0.8,
+          "color": "#a87856"
+        },
+        "windows": {
+          "type": "arched",
+          "width_m": 1.5,
+          "height_m": 2.4,
+          "spacing_m": 4.0,
+          "sill_m": 1.0,
+          "color": "#4b5f72",
+          "frame": "#6e5a44"
+        },
+        "floors": 3,
+        "floor_height_m": 3.7096667048136394,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#a87856",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Redwood City Public Library, a large civic building with pale sandstone-toned walls, arched windows and terracotta accents."
+      },
+      "target": false,
+      "lat": 37.483893,
+      "lon": -122.227439
+    },
+    "osm_way_240212011": {
+      "name": null,
+      "address": "1018 Main Street",
+      "footprint_m2": 140.7,
+      "height_m": 8.6,
+      "eave_m": 4.9,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9b79a",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#7d786f"
+        },
+        "cornice": {
+          "height_m": 0.25,
+          "color": "#efe8d8"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.6,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#566b7a",
+          "frame": "#efe8d8"
+        },
+        "floors": 2,
+        "floor_height_m": 4.860000066757202,
+        "roof": {
+          "shape": "gable",
+          "color": "#797678",
+          "pitch_deg": 31.584739390783042,
+          "overhang_m": 0.8
+        },
+        "note": "Small gabled two-storey retail building with painted siding and a storefront below."
+      },
+      "target": true,
+      "lat": 37.483729,
+      "lon": -122.226362
+    },
+    "osm_way_240212059": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 73.7,
+      "height_m": 8.0,
+      "eave_m": 8.0,
+      "lidar": false,
+      "style": {
+        "walls": {
+          "color": "#c9c4b6",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.3,
+          "color": "#8a8882"
+        },
+        "cornice": {
+          "height_m": 0.2,
+          "color": "#b0aca0"
+        },
+        "windows": {
+          "type": "none",
+          "width_m": 1.0,
+          "height_m": 1.0,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#55697a",
+          "frame": "#58564f"
+        },
+        "floors": 1,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cfcec8",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Small one-storey service outbuilding with plain stucco walls."
+      },
+      "target": false,
+      "lat": 37.483478,
+      "lon": -122.225354
+    },
+    "osm_way_240212209": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 106.6,
+      "height_m": 4.4,
+      "eave_m": 4.4,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#cfc7b4",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#8a8478"
+        },
+        "cornice": {
+          "height_m": 0.2,
+          "color": "#b0a890"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.3,
+          "spacing_m": 3.5,
+          "sill_m": 1.0,
+          "color": "#566b7a",
+          "frame": "#4a4338"
+        },
+        "floors": 1,
+        "floor_height_m": 4.369000095367431,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#9a9a94",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Small one-storey flat-roofed building; the teal aerial roof colour looks like a tarp or misread, so a neutral grey is used."
+      },
+      "target": false,
+      "lat": 37.483674,
+      "lon": -122.225945
+    }
+  },
+  "tree_index": [
+    [
+      0,
+      412,
+      -80.0,
+      -110.0
+    ],
+    [
+      412,
+      332,
+      -39.5,
+      -110.0
+    ],
+    [
+      744,
+      252,
+      -34.5,
+      -110.0
+    ],
+    [
+      996,
+      412,
+      -43.0,
+      -108.0
+    ],
+    [
+      1408,
+      248,
+      -60.5,
+      -107.0
+    ],
+    [
+      1656,
+      252,
+      -79.0,
+      -105.5
+    ],
+    [
+      1908,
+      252,
+      -48.0,
+      -105.0
+    ],
+    [
+      2160,
+      332,
+      -91.0,
+      -104.0
+    ],
+    [
+      2492,
+      252,
+      104.0,
+      -104.0
+    ],
+    [
+      2744,
+      332,
+      59.0,
+      -103.5
+    ],
+    [
+      3076,
+      252,
+      -43.5,
+      -103.0
+    ],
+    [
+      3328,
+      332,
+      -78.0,
+      -100.5
+    ],
+    [
+      3660,
+      252,
+      -49.0,
+      -100.5
+    ],
+    [
+      3912,
+      412,
+      -53.5,
+      -100.0
+    ],
+    [
+      4324,
+      332,
+      60.5,
+      -100.0
+    ],
+    [
+      4656,
+      332,
+      101.0,
+      -99.0
+    ],
+    [
+      4988,
+      412,
+      -8.0,
+      -98.0
+    ],
+    [
+      5400,
+      412,
+      -78.5,
+      -95.5
+    ],
+    [
+      5812,
+      248,
+      -54.0,
+      -94.0
+    ],
+    [
+      6060,
+      332,
+      -9.0,
+      -92.0
+    ],
+    [
+      6392,
+      252,
+      -4.5,
+      -90.0
+    ],
+    [
+      6644,
+      248,
+      -59.0,
+      -88.5
+    ],
+    [
+      6892,
+      412,
+      -11.5,
+      -88.0
+    ],
+    [
+      7304,
+      332,
+      110.0,
+      -87.5
+    ],
+    [
+      7636,
+      332,
+      91.5,
+      -87.0
+    ],
+    [
+      7968,
+      332,
+      -63.0,
+      -86.0
+    ],
+    [
+      8300,
+      252,
+      -0.5,
+      -82.5
+    ],
+    [
+      8552,
+      412,
+      -94.5,
+      -79.5
+    ],
+    [
+      8964,
+      252,
+      -5.0,
+      -79.0
+    ],
+    [
+      9216,
+      252,
+      -2.0,
+      -78.5
+    ],
+    [
+      9468,
+      412,
+      -72.5,
+      -78.0
+    ],
+    [
+      9880,
+      252,
+      -3.0,
+      -76.0
+    ],
+    [
+      10132,
+      332,
+      -101.5,
+      -71.0
+    ],
+    [
+      10464,
+      252,
+      -26.5,
+      -70.0
+    ],
+    [
+      10716,
+      412,
+      -84.0,
+      -69.0
+    ],
+    [
+      11128,
+      332,
+      1.5,
+      -67.0
+    ],
+    [
+      11460,
+      332,
+      101.0,
+      -67.0
+    ],
+    [
+      11792,
+      252,
+      -34.5,
+      -65.0
+    ],
+    [
+      12044,
+      224,
+      -108.5,
+      -62.5
+    ],
+    [
+      12268,
+      252,
+      -43.5,
+      -62.0
+    ],
+    [
+      12520,
+      412,
+      -48.5,
+      -57.5
+    ],
+    [
+      12932,
+      224,
+      -2.0,
+      -57.5
+    ],
+    [
+      13156,
+      332,
+      -30.5,
+      -56.0
+    ],
+    [
+      13488,
+      332,
+      -35.5,
+      -55.5
+    ],
+    [
+      13820,
+      332,
+      110.0,
+      -55.5
+    ],
+    [
+      14152,
+      252,
+      -45.0,
+      -53.5
+    ],
+    [
+      14404,
+      412,
+      -31.5,
+      -51.5
+    ],
+    [
+      14816,
+      252,
+      -38.5,
+      -48.0
+    ],
+    [
+      15068,
+      332,
+      -48.0,
+      -47.5
+    ],
+    [
+      15400,
+      412,
+      -69.5,
+      -46.0
+    ],
+    [
+      15812,
+      252,
+      65.0,
+      -45.5
+    ],
+    [
+      16064,
+      332,
+      -32.5,
+      -45.0
+    ],
+    [
+      16396,
+      332,
+      -38.5,
+      -42.0
+    ],
+    [
+      16728,
+      332,
+      -75.5,
+      -41.5
+    ],
+    [
+      17060,
+      332,
+      -42.0,
+      -39.5
+    ],
+    [
+      17392,
+      252,
+      -82.5,
+      -37.0
+    ],
+    [
+      17644,
+      412,
+      67.0,
+      -36.5
+    ],
+    [
+      18056,
+      252,
+      31.0,
+      -35.5
+    ],
+    [
+      18308,
+      332,
+      -40.5,
+      -32.0
+    ],
+    [
+      18640,
+      332,
+      -51.5,
+      -31.5
+    ],
+    [
+      18972,
+      332,
+      -90.0,
+      -31.0
+    ],
+    [
+      19304,
+      224,
+      5.5,
+      -30.0
+    ],
+    [
+      19528,
+      412,
+      25.5,
+      -27.5
+    ],
+    [
+      19940,
+      412,
+      -96.0,
+      -26.0
+    ],
+    [
+      20352,
+      332,
+      -32.0,
+      -26.0
+    ],
+    [
+      20684,
+      252,
+      -12.5,
+      -25.0
+    ],
+    [
+      20936,
+      412,
+      6.5,
+      -23.5
+    ],
+    [
+      21348,
+      412,
+      -70.5,
+      -23.0
+    ],
+    [
+      21760,
+      252,
+      -62.0,
+      -21.0
+    ],
+    [
+      22012,
+      332,
+      -57.5,
+      -21.0
+    ],
+    [
+      22344,
+      412,
+      -100.5,
+      -19.5
+    ],
+    [
+      22756,
+      252,
+      -72.5,
+      -19.5
+    ],
+    [
+      23008,
+      412,
+      -37.5,
+      -19.5
+    ],
+    [
+      23420,
+      412,
+      -6.5,
+      -18.5
+    ],
+    [
+      23832,
+      412,
+      41.0,
+      -16.5
+    ],
+    [
+      24244,
+      412,
+      -108.0,
+      -15.5
+    ],
+    [
+      24656,
+      252,
+      110.0,
+      -14.5
+    ],
+    [
+      24908,
+      252,
+      110.0,
+      -12.0
+    ],
+    [
+      25160,
+      252,
+      -5.5,
+      -11.0
+    ],
+    [
+      25412,
+      332,
+      -41.5,
+      -9.5
+    ],
+    [
+      25744,
+      412,
+      -49.0,
+      -9.0
+    ],
+    [
+      26156,
+      332,
+      -9.5,
+      -9.0
+    ],
+    [
+      26488,
+      332,
+      -16.0,
+      -8.0
+    ],
+    [
+      26820,
+      332,
+      -61.5,
+      -5.5
+    ],
+    [
+      27152,
+      252,
+      105.0,
+      -5.5
+    ],
+    [
+      27404,
+      412,
+      -52.0,
+      -2.0
+    ],
+    [
+      27816,
+      252,
+      3.0,
+      -2.0
+    ],
+    [
+      28068,
+      252,
+      105.5,
+      -1.5
+    ],
+    [
+      28320,
+      412,
+      -80.5,
+      -1.0
+    ],
+    [
+      28732,
+      332,
+      101.0,
+      -1.0
+    ],
+    [
+      29064,
+      252,
+      98.0,
+      0.0
+    ],
+    [
+      29316,
+      412,
+      -22.5,
+      0.5
+    ],
+    [
+      29728,
+      252,
+      0.0,
+      2.5
+    ],
+    [
+      29980,
+      412,
+      94.0,
+      3.0
+    ],
+    [
+      30392,
+      252,
+      -53.5,
+      3.5
+    ],
+    [
+      30644,
+      412,
+      -22.0,
+      3.5
+    ],
+    [
+      31056,
+      332,
+      51.0,
+      4.0
+    ],
+    [
+      31388,
+      412,
+      88.0,
+      6.0
+    ],
+    [
+      31800,
+      332,
+      53.5,
+      10.0
+    ],
+    [
+      32132,
+      332,
+      -69.0,
+      14.0
+    ],
+    [
+      32464,
+      332,
+      -54.5,
+      15.5
+    ],
+    [
+      32796,
+      252,
+      -43.0,
+      16.5
+    ],
+    [
+      33048,
+      412,
+      -38.0,
+      17.0
+    ],
+    [
+      33460,
+      332,
+      -28.5,
+      17.0
+    ],
+    [
+      33792,
+      412,
+      -23.5,
+      18.0
+    ],
+    [
+      34204,
+      412,
+      -18.0,
+      18.0
+    ],
+    [
+      34616,
+      332,
+      -9.5,
+      18.5
+    ],
+    [
+      34948,
+      412,
+      -5.0,
+      18.5
+    ],
+    [
+      35360,
+      252,
+      1.5,
+      18.5
+    ],
+    [
+      35612,
+      332,
+      110.0,
+      21.0
+    ],
+    [
+      35944,
+      332,
+      -72.5,
+      21.5
+    ],
+    [
+      36276,
+      252,
+      -62.0,
+      22.5
+    ],
+    [
+      36528,
+      252,
+      -40.5,
+      26.0
+    ],
+    [
+      36780,
+      332,
+      -35.0,
+      26.0
+    ],
+    [
+      37112,
+      252,
+      -72.0,
+      27.5
+    ],
+    [
+      37364,
+      252,
+      -31.5,
+      27.5
+    ],
+    [
+      37616,
+      252,
+      -22.5,
+      27.5
+    ],
+    [
+      37868,
+      252,
+      -12.0,
+      28.0
+    ],
+    [
+      38120,
+      412,
+      -65.0,
+      29.5
+    ],
+    [
+      38532,
+      252,
+      3.5,
+      34.5
+    ],
+    [
+      38784,
+      332,
+      87.0,
+      35.0
+    ],
+    [
+      39116,
+      252,
+      -86.5,
+      36.5
+    ],
+    [
+      39368,
+      252,
+      -67.5,
+      39.0
+    ],
+    [
+      39620,
+      412,
+      2.5,
+      41.0
+    ],
+    [
+      40032,
+      412,
+      -46.5,
+      42.5
+    ],
+    [
+      40444,
+      332,
+      -38.5,
+      45.5
+    ],
+    [
+      40776,
+      332,
+      -27.5,
+      46.5
+    ],
+    [
+      41108,
+      332,
+      -21.0,
+      46.5
+    ],
+    [
+      41440,
+      252,
+      -18.0,
+      47.0
+    ],
+    [
+      41692,
+      332,
+      -34.0,
+      47.5
+    ],
+    [
+      42024,
+      412,
+      -9.5,
+      48.0
+    ],
+    [
+      42436,
+      252,
+      -5.5,
+      48.0
+    ],
+    [
+      42688,
+      412,
+      54.5,
+      49.5
+    ],
+    [
+      43100,
+      412,
+      48.5,
+      50.5
+    ],
+    [
+      43512,
+      252,
+      41.5,
+      54.5
+    ],
+    [
+      43764,
+      332,
+      37.0,
+      57.0
+    ],
+    [
+      44096,
+      412,
+      34.5,
+      58.5
+    ],
+    [
+      44508,
+      332,
+      103.0,
+      58.5
+    ],
+    [
+      44840,
+      332,
+      59.0,
+      59.0
+    ],
+    [
+      45172,
+      412,
+      31.0,
+      60.5
+    ],
+    [
+      45584,
+      412,
+      -42.5,
+      66.0
+    ],
+    [
+      45996,
+      252,
+      -36.5,
+      66.0
+    ],
+    [
+      46248,
+      412,
+      -28.5,
+      66.0
+    ],
+    [
+      46660,
+      332,
+      -21.0,
+      67.0
+    ],
+    [
+      46992,
+      412,
+      92.0,
+      68.5
+    ],
+    [
+      47404,
+      212,
+      69.0,
+      69.0
+    ],
+    [
+      47616,
+      412,
+      -6.5,
+      70.5
+    ],
+    [
+      48028,
+      248,
+      -67.0,
+      71.0
+    ],
+    [
+      48276,
+      412,
+      75.0,
+      71.0
+    ],
+    [
+      48688,
+      224,
+      -70.5,
+      71.5
+    ],
+    [
+      48912,
+      236,
+      69.5,
+      73.0
+    ],
+    [
+      49148,
+      332,
+      -1.5,
+      76.0
+    ],
+    [
+      49480,
+      252,
+      20.0,
+      76.0
+    ],
+    [
+      49732,
+      412,
+      -67.0,
+      78.5
+    ],
+    [
+      50144,
+      332,
+      -0.5,
+      79.0
+    ],
+    [
+      50476,
+      332,
+      70.5,
+      79.0
+    ],
+    [
+      50808,
+      332,
+      80.5,
+      80.0
+    ],
+    [
+      51140,
+      332,
+      96.0,
+      80.0
+    ],
+    [
+      51472,
+      412,
+      70.5,
+      83.5
+    ],
+    [
+      51884,
+      412,
+      80.5,
+      84.0
+    ],
+    [
+      52296,
+      332,
+      105.0,
+      84.0
+    ],
+    [
+      52628,
+      412,
+      -92.0,
+      87.0
+    ],
+    [
+      53040,
+      252,
+      -86.5,
+      91.5
+    ],
+    [
+      53292,
+      252,
+      -66.5,
+      93.0
+    ],
+    [
+      53544,
+      60,
+      -101.0,
+      93.5
+    ],
+    [
+      53604,
+      252,
+      -77.0,
+      97.0
+    ],
+    [
+      53856,
+      332,
+      103.5,
+      97.5
+    ],
+    [
+      54188,
+      332,
+      -107.0,
+      98.0
+    ],
+    [
+      54520,
+      252,
+      110.0,
+      101.5
+    ],
+    [
+      54772,
+      332,
+      104.0,
+      103.0
+    ],
+    [
+      55104,
+      252,
+      -72.5,
+      104.0
+    ],
+    [
+      55356,
+      252,
+      -81.0,
+      107.0
+    ],
+    [
+      55608,
+      236,
+      -76.5,
+      110.0
+    ],
+    [
+      55844,
+      252,
+      90.0,
+      110.0
+    ],
+    [
+      56096,
+      252,
+      106.5,
+      110.0
+    ]
+  ],
+  "trees": {
+    "broadleaf": 163,
+    "conifer": 1,
+    "palm": 11
+  },
+  "prop_index": [
+    [
+      0,
+      40,
+      -71.21,
+      -15.65
+    ]
+  ],
+  "props": {
+    "bench": 1
+  },
+  "lights": []
+}

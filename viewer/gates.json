@@ -1,0 +1,4809 @@
+{
+  "center": {
+    "lat": 37.43005,
+    "lon": -122.17325
+  },
+  "radius": 150.0,
+  "srs": "EPSG:32610",
+  "extent": [
+    -180.0,
+    -180.0,
+    180.0,
+    180.0
+  ],
+  "elevation_origin_m": 27.19,
+  "terrain": {
+    "min": -6.74,
+    "max": 5.06
+  },
+  "sources": [
+    "OpenStreetMap",
+    "USGS 3DEP CA_SantaClaraCounty_2020",
+    "USDA NAIP 2024-05-20"
+  ],
+  "buildings": {
+    "osm_way_81794794": {
+      "name": "Spilker Engineering and Applied Sciences",
+      "address": "348 Via Pueblo",
+      "footprint_m2": 2195.3,
+      "height_m": 24.0,
+      "eave_m": 18.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c3a0",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#b8a07a"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#c9b48e"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 2.0,
+          "spacing_m": 3.6,
+          "sill_m": 0.9,
+          "color": "#4a6070",
+          "frame": "#e8e0d0"
+        },
+        "floors": 5,
+        "floor_height_m": 5.5,
+        "roof": {
+          "shape": "gable",
+          "color": "#b5553a",
+          "pitch_deg": 22.59480229842697,
+          "overhang_m": 0.8
+        },
+        "note": "Modern Stanford engineering building with buff sandstone-toned walls, regular punched windows and a red clay tile roof."
+      },
+      "target": false,
+      "lat": 37.428805,
+      "lon": -122.174038
+    },
+    "osm_way_86355804": {
+      "name": "Paul G. Allen",
+      "address": "420 Via Palou",
+      "footprint_m2": 4081.8,
+      "height_m": 14.4,
+      "eave_m": -1.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c4a2",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#b9a47f"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#c8b490"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.8,
+          "spacing_m": 3.4,
+          "sill_m": 0.9,
+          "color": "#4b6272",
+          "frame": "#e6dcc8"
+        },
+        "floors": 4,
+        "floor_height_m": 3.0,
+        "roof": {
+          "shape": "gable",
+          "color": "#b5553a",
+          "pitch_deg": 21.21539499618072,
+          "overhang_m": 0.8
+        },
+        "note": "Large Allen center for integrated systems with sandstone walls and a clay tile roof, partly set into a sunken grade."
+      },
+      "target": false,
+      "lat": 37.429555,
+      "lon": -122.174857
+    },
+    "osm_way_158630340": {
+      "name": "James H. Clark Center",
+      "address": "318 Campus Drive West",
+      "footprint_m2": 7769.7,
+      "height_m": 19.3,
+      "eave_m": 17.9,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9ced0",
+          "material": "glass"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#8d9396"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#9ca3a6"
+        },
+        "windows": {
+          "type": "curtain",
+          "width_m": 1.5,
+          "height_m": 3.4,
+          "spacing_m": 1.5,
+          "sill_m": 0.3,
+          "color": "#6f93a6",
+          "frame": "#7d8588"
+        },
+        "floors": 4,
+        "floor_height_m": 3.573599865722656,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c8cfcf",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Clark Center is a long, light-filled glass and steel science hub with exposed metal frames and a flat roof."
+      },
+      "target": false,
+      "lat": 37.431373,
+      "lon": -122.174153
+    },
+    "osm_way_232841885": {
+      "name": "Gates Computer Science",
+      "address": "353 Jane Stanford Way",
+      "footprint_m2": 3074.3,
+      "height_m": 26.0,
+      "eave_m": 16.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d6bf9c",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#b49c78"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#c6ad88"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.9,
+          "spacing_m": 3.3,
+          "sill_m": 0.9,
+          "color": "#46596a",
+          "frame": "#e8dfcc"
+        },
+        "floors": 4,
+        "floor_height_m": 3.369799865722656,
+        "roof": {
+          "shape": "hip",
+          "color": "#b2654c",
+          "pitch_deg": 31.88372330044488,
+          "overhang_m": 0.8
+        },
+        "note": "Gates Computer Science, a sandstone building with a red tile hip roof, punched windows and arcade-like details."
+      },
+      "target": true,
+      "lat": 37.430126,
+      "lon": -122.17344
+    },
+    "osm_way_232841887": {
+      "name": "Gilbert Hall",
+      "address": "371 Jane Stanford Way",
+      "footprint_m2": 2081.0,
+      "height_m": 25.3,
+      "eave_m": 19.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c7a6",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#b7a280"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#c9b794"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.9,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#465a6a",
+          "frame": "#e8e0cf"
+        },
+        "floors": 5,
+        "floor_height_m": 3.926399963378907,
+        "roof": {
+          "shape": "gable",
+          "color": "#b5553a",
+          "pitch_deg": 30.080175238253098,
+          "overhang_m": 0.8
+        },
+        "note": "Gilbert Hall is an older Stanford sandstone building with a tall gable roof; the roof is likely red tile."
+      },
+      "target": false,
+      "lat": 37.430039,
+      "lon": -122.172497
+    },
+    "osm_way_232841892": {
+      "name": "Hewlett Teaching Center",
+      "address": "370 Jane Stanford Way",
+      "footprint_m2": 1538.8,
+      "height_m": 14.9,
+      "eave_m": 9.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#dcc9a6",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#bba682"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#cdb994"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 2.2,
+          "spacing_m": 3.8,
+          "sill_m": 0.9,
+          "color": "#4a5e6e",
+          "frame": "#e8dfcc"
+        },
+        "floors": 2,
+        "floor_height_m": 4.520000274658205,
+        "roof": {
+          "shape": "gable",
+          "color": "#b5553a",
+          "pitch_deg": 13.603954911613707,
+          "overhang_m": 0.8
+        },
+        "note": "Hewlett Teaching Center has sandstone walls with a large lecture hall volume under a tile roof."
+      },
+      "target": false,
+      "lat": 37.429016,
+      "lon": -122.172886
+    },
+    "osm_way_232841900": {
+      "name": "Stauffer I",
+      "address": "369 North-South Axis",
+      "footprint_m2": 824.6,
+      "height_m": 11.9,
+      "eave_m": 8.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c6a3",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#b9a47f"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#c8b490"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 1.9,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#4a5e6e",
+          "frame": "#e8dfcc"
+        },
+        "floors": 2,
+        "floor_height_m": 4.069499824523927,
+        "roof": {
+          "shape": "hip",
+          "color": "#b5553a",
+          "pitch_deg": 20.250201539344655,
+          "overhang_m": 0.8
+        },
+        "note": "Stauffer I is a low sandstone lab building with a red tile hip roof."
+      },
+      "target": false,
+      "lat": 37.431198,
+      "lon": -122.172157
+    },
+    "osm_way_232841901": {
+      "name": "Stauffer II",
+      "address": "375 North-South Axis",
+      "footprint_m2": 806.8,
+      "height_m": 11.5,
+      "eave_m": 8.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c6a3",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#b9a47f"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#c8b490"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 1.9,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#4a5e6e",
+          "frame": "#e8dfcc"
+        },
+        "floors": 2,
+        "floor_height_m": 4.05900008392334,
+        "roof": {
+          "shape": "hip",
+          "color": "#b5553a",
+          "pitch_deg": 20.30768047837926,
+          "overhang_m": 0.8
+        },
+        "note": "Stauffer II mirrors its twin with sandstone walls and a red tile hip roof."
+      },
+      "target": false,
+      "lat": 37.430867,
+      "lon": -122.172273
+    },
+    "osm_way_232841930": {
+      "name": "Sequoia Hall",
+      "address": null,
+      "footprint_m2": 1207.2,
+      "height_m": 12.3,
+      "eave_m": 7.3,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c4a0",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#b7a17c"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#c8b38d"
+        },
+        "windows": {
+          "type": "arched",
+          "width_m": 1.1,
+          "height_m": 1.9,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#44586a",
+          "frame": "#e8dfcc"
+        },
+        "floors": 2,
+        "floor_height_m": 3.649000030517577,
+        "roof": {
+          "shape": "hip",
+          "color": "#b5553a",
+          "pitch_deg": 26.854228200865958,
+          "overhang_m": 0.8
+        },
+        "note": "Sequoia Hall is an early Stanford sandstone building in Mission Revival style with a red tile hip roof and arched openings."
+      },
+      "target": false,
+      "lat": 37.428943,
+      "lon": -122.172214
+    },
+    "osm_way_232841932": {
+      "name": "Varian Physics Laboratory",
+      "address": "382 Via Pueblo Mall",
+      "footprint_m2": 2010.3,
+      "height_m": 18.9,
+      "eave_m": 12.7,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d6c19d",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.1,
+          "color": "#b49e79"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#c6b28c"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 1.9,
+          "spacing_m": 3.4,
+          "sill_m": 0.9,
+          "color": "#46596a",
+          "frame": "#e8dfcc"
+        },
+        "floors": 3,
+        "floor_height_m": 4.239999933878582,
+        "roof": {
+          "shape": "hip",
+          "color": "#b5553a",
+          "pitch_deg": 22.84991060643598,
+          "overhang_m": 0.8
+        },
+        "note": "Varian Physics Laboratory has sandstone walls, regular punched windows and a red tile hip roof."
+      },
+      "target": false,
+      "lat": 37.428529,
+      "lon": -122.172567
+    },
+    "osm_way_232841933": {
+      "name": "Packard",
+      "address": "350 Jane Stanford Way",
+      "footprint_m2": 3043.0,
+      "height_m": 17.4,
+      "eave_m": 14.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d7c5a4",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#b8a37f"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#c9b690"
+        },
+        "windows": {
+          "type": "ribbon",
+          "width_m": 2.5,
+          "height_m": 1.6,
+          "spacing_m": 3.5,
+          "sill_m": 1.0,
+          "color": "#506a7a",
+          "frame": "#d8d0c0"
+        },
+        "floors": 3,
+        "floor_height_m": 4.653666931152344,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c7beb4",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Packard Electrical Engineering is a sandstone-clad mid-century block with a flat roof and wide window bands."
+      },
+      "target": false,
+      "lat": 37.429262,
+      "lon": -122.173851
+    },
+    "osm_way_232841951": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 149.6,
+      "height_m": 6.0,
+      "eave_m": 3.5,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c8a8",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#b8a688"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#c8b898"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.3,
+          "spacing_m": 3.2,
+          "sill_m": 1.0,
+          "color": "#4a5e6e",
+          "frame": "#f0ead8"
+        },
+        "floors": 1,
+        "floor_height_m": 3.534999374389649,
+        "roof": {
+          "shape": "gable",
+          "color": "#b5553a",
+          "pitch_deg": 12.844925715231017,
+          "overhang_m": 0.8
+        },
+        "note": "Small campus outbuilding with stucco walls and a tile gable roof."
+      },
+      "target": false,
+      "lat": 37.43104,
+      "lon": -122.172242
+    },
+    "osm_way_469393555": {
+      "name": "Sapp Center for Science Teaching and Learning",
+      "address": "376 Lomita Drive",
+      "footprint_m2": 3038.9,
+      "height_m": 8.0,
+      "eave_m": 8.0,
+      "lidar": false,
+      "style": {
+        "walls": {
+          "color": "#d5c3a2",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#b6a17d"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#c8b690"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 2.0,
+          "spacing_m": 3.4,
+          "sill_m": 0.9,
+          "color": "#4a5e6e",
+          "frame": "#e8dfcc"
+        },
+        "floors": 4,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#bc5d3c",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Sapp Center is a modern sandstone-toned teaching and lab building with a flat roof and regular window grid."
+      },
+      "target": false,
+      "lat": 37.430714,
+      "lon": -122.17155
+    },
+    "osm_way_597085021": {
+      "name": "Anne T. and Robert M. Bass Biology Research Building",
+      "address": "327 Campus Drive",
+      "footprint_m2": 2505.7,
+      "height_m": 24.4,
+      "eave_m": 20.3,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c6a5",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#b9a47f"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#c9b690"
+        },
+        "windows": {
+          "type": "ribbon",
+          "width_m": 2.8,
+          "height_m": 1.7,
+          "spacing_m": 3.5,
+          "sill_m": 1.0,
+          "color": "#4f7080",
+          "frame": "#cfc8b8"
+        },
+        "floors": 5,
+        "floor_height_m": 4.055399856567384,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#9a9a94",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Bass Biology is a sandstone lab building with window bands; the green aerial roof color is likely a green roof or error, so a neutral gray is used."
+      },
+      "target": false,
+      "lat": 37.430898,
+      "lon": -122.173276
+    },
+    "osm_way_643965064": {
+      "name": "Annette's Cafe",
+      "address": "382",
+      "footprint_m2": 123.6,
+      "height_m": 4.6,
+      "eave_m": 4.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e2d2b0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#b8a688"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#cdbb98"
+        },
+        "windows": {
+          "type": "curtain",
+          "width_m": 2.0,
+          "height_m": 2.4,
+          "spacing_m": 2.0,
+          "sill_m": 0.5,
+          "color": "#6a8c9c",
+          "frame": "#5a4a3a"
+        },
+        "floors": 1,
+        "floor_height_m": 4.574000137329101,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cc9432",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Annette's Cafe is a small single-storey cafe with large glazed windows and warm stucco walls."
+      },
+      "target": false,
+      "lat": 37.430435,
+      "lon": -122.172458
+    },
+    "osm_way_981290803": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 1882.5,
+      "height_m": 18.5,
+      "eave_m": 8.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c8c2b4",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#9a958a"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#aaa597"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.5,
+          "height_m": 1.6,
+          "spacing_m": 4.0,
+          "sill_m": 1.2,
+          "color": "#4a5a66",
+          "frame": "#8a8a84"
+        },
+        "floors": 3,
+        "floor_height_m": 4.030000183105468,
+        "roof": {
+          "shape": "gable",
+          "color": "#838891",
+          "pitch_deg": 26.422749600871047,
+          "overhang_m": 0.8
+        },
+        "note": "Long utilitarian service or lab structure with gray concrete walls and a metal gable roof."
+      },
+      "target": false,
+      "lat": 37.429913,
+      "lon": -122.174834
+    },
+    "osm_way_1434557267": {
+      "name": "Computing & Data Science",
+      "address": "389 Jane Stanford Way",
+      "footprint_m2": 3380.0,
+      "height_m": 19.3,
+      "eave_m": 11.4,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d7c4a2",
+          "material": "sandstone"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#b8a37f"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#c9b690"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 2.1,
+          "spacing_m": 3.5,
+          "sill_m": 0.9,
+          "color": "#46596a",
+          "frame": "#e8dfcc"
+        },
+        "floors": 4,
+        "floor_height_m": 3.0,
+        "roof": {
+          "shape": "gable",
+          "color": "#b5553a",
+          "pitch_deg": 29.655675841734787,
+          "overhang_m": 0.8
+        },
+        "note": "Newer Computing & Data Science building in Stanford sandstone tones with a red tile gable roof and generous windows."
+      },
+      "target": false,
+      "lat": 37.429981,
+      "lon": -122.171785
+    }
+  },
+  "tree_index": [
+    [
+      0,
+      412,
+      -179.5,
+      -180.0
+    ],
+    [
+      412,
+      332,
+      -20.5,
+      -180.0
+    ],
+    [
+      744,
+      252,
+      21.0,
+      -180.0
+    ],
+    [
+      996,
+      412,
+      108.0,
+      -180.0
+    ],
+    [
+      1408,
+      252,
+      154.0,
+      -180.0
+    ],
+    [
+      1660,
+      412,
+      160.0,
+      -180.0
+    ],
+    [
+      2072,
+      412,
+      14.0,
+      -179.5
+    ],
+    [
+      2484,
+      252,
+      142.5,
+      -179.5
+    ],
+    [
+      2736,
+      412,
+      -109.5,
+      -178.0
+    ],
+    [
+      3148,
+      252,
+      180.0,
+      -178.0
+    ],
+    [
+      3400,
+      332,
+      3.0,
+      -177.0
+    ],
+    [
+      3732,
+      332,
+      9.0,
+      -177.0
+    ],
+    [
+      4064,
+      332,
+      22.5,
+      -175.5
+    ],
+    [
+      4396,
+      412,
+      -93.0,
+      -175.0
+    ],
+    [
+      4808,
+      212,
+      -171.0,
+      -174.5
+    ],
+    [
+      5020,
+      412,
+      -98.0,
+      -174.0
+    ],
+    [
+      5432,
+      412,
+      115.5,
+      -174.0
+    ],
+    [
+      5844,
+      252,
+      -109.0,
+      -173.5
+    ],
+    [
+      6096,
+      412,
+      -57.0,
+      -173.5
+    ],
+    [
+      6508,
+      412,
+      -10.5,
+      -173.5
+    ],
+    [
+      6920,
+      412,
+      -5.0,
+      -173.5
+    ],
+    [
+      7332,
+      412,
+      180.0,
+      -173.5
+    ],
+    [
+      7744,
+      212,
+      -177.0,
+      -173.0
+    ],
+    [
+      7956,
+      252,
+      16.0,
+      -173.0
+    ],
+    [
+      8208,
+      332,
+      -63.0,
+      -172.5
+    ],
+    [
+      8540,
+      252,
+      11.0,
+      -171.5
+    ],
+    [
+      8792,
+      332,
+      4.0,
+      -170.0
+    ],
+    [
+      9124,
+      332,
+      145.0,
+      -169.0
+    ],
+    [
+      9456,
+      412,
+      -135.0,
+      -168.5
+    ],
+    [
+      9868,
+      332,
+      -1.5,
+      -168.5
+    ],
+    [
+      10200,
+      412,
+      102.5,
+      -168.5
+    ],
+    [
+      10612,
+      412,
+      -58.5,
+      -167.5
+    ],
+    [
+      11024,
+      252,
+      -8.0,
+      -167.5
+    ],
+    [
+      11276,
+      332,
+      137.0,
+      -167.0
+    ],
+    [
+      11608,
+      412,
+      109.5,
+      -166.0
+    ],
+    [
+      12020,
+      212,
+      -169.0,
+      -165.5
+    ],
+    [
+      12232,
+      212,
+      -175.5,
+      -164.0
+    ],
+    [
+      12444,
+      412,
+      -90.0,
+      -164.0
+    ],
+    [
+      12856,
+      412,
+      9.0,
+      -164.0
+    ],
+    [
+      13268,
+      252,
+      -109.5,
+      -163.5
+    ],
+    [
+      13520,
+      252,
+      -94.5,
+      -163.0
+    ],
+    [
+      13772,
+      332,
+      -6.0,
+      -162.5
+    ],
+    [
+      14104,
+      412,
+      -180.0,
+      -162.0
+    ],
+    [
+      14516,
+      332,
+      98.5,
+      -162.0
+    ],
+    [
+      14848,
+      332,
+      -151.5,
+      -161.5
+    ],
+    [
+      15180,
+      412,
+      138.5,
+      -161.5
+    ],
+    [
+      15592,
+      412,
+      -1.0,
+      -161.0
+    ],
+    [
+      16004,
+      412,
+      -14.0,
+      -160.0
+    ],
+    [
+      16416,
+      412,
+      133.0,
+      -159.0
+    ],
+    [
+      16828,
+      252,
+      136.5,
+      -158.5
+    ],
+    [
+      17080,
+      332,
+      140.5,
+      -158.5
+    ],
+    [
+      17412,
+      412,
+      -17.5,
+      -158.0
+    ],
+    [
+      17824,
+      252,
+      -104.0,
+      -157.0
+    ],
+    [
+      18076,
+      252,
+      11.0,
+      -157.0
+    ],
+    [
+      18328,
+      252,
+      -28.0,
+      -155.5
+    ],
+    [
+      18580,
+      332,
+      4.0,
+      -155.5
+    ],
+    [
+      18912,
+      412,
+      -3.5,
+      -155.0
+    ],
+    [
+      19324,
+      252,
+      -124.0,
+      -154.5
+    ],
+    [
+      19576,
+      252,
+      106.5,
+      -153.5
+    ],
+    [
+      19828,
+      332,
+      101.0,
+      -153.0
+    ],
+    [
+      20160,
+      332,
+      119.0,
+      -153.0
+    ],
+    [
+      20492,
+      332,
+      135.5,
+      -153.0
+    ],
+    [
+      20824,
+      252,
+      1.5,
+      -152.5
+    ],
+    [
+      21076,
+      252,
+      -12.0,
+      -152.0
+    ],
+    [
+      21328,
+      332,
+      96.5,
+      -151.5
+    ],
+    [
+      21660,
+      252,
+      -19.5,
+      -151.0
+    ],
+    [
+      21912,
+      332,
+      132.5,
+      -151.0
+    ],
+    [
+      22244,
+      252,
+      148.0,
+      -150.5
+    ],
+    [
+      22496,
+      332,
+      -177.5,
+      -149.5
+    ],
+    [
+      22828,
+      412,
+      -172.5,
+      -149.5
+    ],
+    [
+      23240,
+      252,
+      90.0,
+      -149.5
+    ],
+    [
+      23492,
+      252,
+      -155.0,
+      -148.0
+    ],
+    [
+      23744,
+      332,
+      13.5,
+      -148.0
+    ],
+    [
+      24076,
+      412,
+      -16.5,
+      -147.5
+    ],
+    [
+      24488,
+      252,
+      139.5,
+      -147.5
+    ],
+    [
+      24740,
+      412,
+      8.0,
+      -147.0
+    ],
+    [
+      25152,
+      332,
+      132.5,
+      -147.0
+    ],
+    [
+      25484,
+      412,
+      143.5,
+      -146.5
+    ],
+    [
+      25896,
+      412,
+      84.5,
+      -145.5
+    ],
+    [
+      26308,
+      412,
+      -25.5,
+      -145.0
+    ],
+    [
+      26720,
+      332,
+      -2.0,
+      -145.0
+    ],
+    [
+      27052,
+      412,
+      74.0,
+      -145.0
+    ],
+    [
+      27464,
+      332,
+      -170.5,
+      -144.5
+    ],
+    [
+      27796,
+      412,
+      -148.0,
+      -144.5
+    ],
+    [
+      28208,
+      332,
+      3.5,
+      -144.5
+    ],
+    [
+      28540,
+      412,
+      -175.5,
+      -143.0
+    ],
+    [
+      28952,
+      252,
+      59.0,
+      -143.0
+    ],
+    [
+      29204,
+      412,
+      139.5,
+      -143.0
+    ],
+    [
+      29616,
+      412,
+      111.5,
+      -142.5
+    ],
+    [
+      30028,
+      332,
+      84.0,
+      -142.0
+    ],
+    [
+      30360,
+      332,
+      -18.0,
+      -140.0
+    ],
+    [
+      30692,
+      332,
+      64.0,
+      -140.0
+    ],
+    [
+      31024,
+      252,
+      123.0,
+      -140.0
+    ],
+    [
+      31276,
+      252,
+      -12.5,
+      -139.0
+    ],
+    [
+      31528,
+      252,
+      51.5,
+      -139.0
+    ],
+    [
+      31780,
+      332,
+      -169.5,
+      -138.5
+    ],
+    [
+      32112,
+      412,
+      15.0,
+      -138.5
+    ],
+    [
+      32524,
+      252,
+      44.5,
+      -138.5
+    ],
+    [
+      32776,
+      252,
+      -112.0,
+      -137.5
+    ],
+    [
+      33028,
+      252,
+      -23.5,
+      -137.0
+    ],
+    [
+      33280,
+      252,
+      85.5,
+      -136.0
+    ],
+    [
+      33532,
+      252,
+      -174.0,
+      -135.5
+    ],
+    [
+      33784,
+      252,
+      5.5,
+      -135.5
+    ],
+    [
+      34036,
+      332,
+      75.0,
+      -135.5
+    ],
+    [
+      34368,
+      252,
+      141.5,
+      -135.5
+    ],
+    [
+      34620,
+      332,
+      25.5,
+      -134.5
+    ],
+    [
+      34952,
+      412,
+      31.0,
+      -134.5
+    ],
+    [
+      35364,
+      332,
+      60.0,
+      -134.5
+    ],
+    [
+      35696,
+      412,
+      113.5,
+      -134.0
+    ],
+    [
+      36108,
+      332,
+      55.5,
+      -133.5
+    ],
+    [
+      36440,
+      412,
+      20.5,
+      -132.0
+    ],
+    [
+      36852,
+      252,
+      66.0,
+      -132.0
+    ],
+    [
+      37104,
+      412,
+      17.5,
+      -131.5
+    ],
+    [
+      37516,
+      412,
+      -111.0,
+      -130.5
+    ],
+    [
+      37928,
+      412,
+      143.0,
+      -130.5
+    ],
+    [
+      38340,
+      412,
+      -20.5,
+      -128.5
+    ],
+    [
+      38752,
+      332,
+      115.5,
+      -128.0
+    ],
+    [
+      39084,
+      332,
+      89.5,
+      -127.5
+    ],
+    [
+      39416,
+      252,
+      -28.0,
+      -126.5
+    ],
+    [
+      39668,
+      252,
+      -37.5,
+      -125.5
+    ],
+    [
+      39920,
+      332,
+      128.5,
+      -124.5
+    ],
+    [
+      40252,
+      412,
+      64.5,
+      -124.0
+    ],
+    [
+      40664,
+      332,
+      150.0,
+      -123.0
+    ],
+    [
+      40996,
+      332,
+      153.5,
+      -123.0
+    ],
+    [
+      41328,
+      332,
+      -108.0,
+      -122.5
+    ],
+    [
+      41660,
+      252,
+      -46.5,
+      -122.5
+    ],
+    [
+      41912,
+      412,
+      142.5,
+      -121.5
+    ],
+    [
+      42324,
+      332,
+      -56.0,
+      -121.0
+    ],
+    [
+      42656,
+      332,
+      -9.5,
+      -120.5
+    ],
+    [
+      42988,
+      412,
+      -4.5,
+      -120.5
+    ],
+    [
+      43400,
+      412,
+      -29.5,
+      -120.0
+    ],
+    [
+      43812,
+      252,
+      -63.5,
+      -118.5
+    ],
+    [
+      44064,
+      332,
+      -35.0,
+      -117.5
+    ],
+    [
+      44396,
+      332,
+      -2.5,
+      -117.5
+    ],
+    [
+      44728,
+      412,
+      -11.5,
+      -117.0
+    ],
+    [
+      45140,
+      252,
+      -72.0,
+      -116.0
+    ],
+    [
+      45392,
+      332,
+      -80.5,
+      -114.0
+    ],
+    [
+      45724,
+      332,
+      -6.0,
+      -114.0
+    ],
+    [
+      46056,
+      412,
+      -55.5,
+      -113.5
+    ],
+    [
+      46468,
+      412,
+      143.0,
+      -113.5
+    ],
+    [
+      46880,
+      332,
+      -52.5,
+      -112.5
+    ],
+    [
+      47212,
+      332,
+      -1.5,
+      -112.0
+    ],
+    [
+      47544,
+      332,
+      -89.0,
+      -111.5
+    ],
+    [
+      47876,
+      412,
+      115.5,
+      -111.5
+    ],
+    [
+      48288,
+      252,
+      -10.0,
+      -111.0
+    ],
+    [
+      48540,
+      332,
+      132.5,
+      -111.0
+    ],
+    [
+      48872,
+      332,
+      -62.5,
+      -110.5
+    ],
+    [
+      49204,
+      412,
+      62.0,
+      -110.5
+    ],
+    [
+      49616,
+      332,
+      138.5,
+      -109.0
+    ],
+    [
+      49948,
+      252,
+      -78.5,
+      -107.0
+    ],
+    [
+      50200,
+      332,
+      148.5,
+      -107.0
+    ],
+    [
+      50532,
+      252,
+      126.0,
+      -106.0
+    ],
+    [
+      50784,
+      252,
+      -85.0,
+      -105.0
+    ],
+    [
+      51036,
+      412,
+      -88.0,
+      -104.5
+    ],
+    [
+      51448,
+      412,
+      136.5,
+      -104.0
+    ],
+    [
+      51860,
+      412,
+      114.5,
+      -103.5
+    ],
+    [
+      52272,
+      252,
+      143.0,
+      -102.5
+    ],
+    [
+      52524,
+      252,
+      104.0,
+      -101.0
+    ],
+    [
+      52776,
+      252,
+      108.5,
+      -100.5
+    ],
+    [
+      53028,
+      332,
+      -130.0,
+      -98.5
+    ],
+    [
+      53360,
+      332,
+      93.5,
+      -98.0
+    ],
+    [
+      53692,
+      252,
+      77.0,
+      -97.5
+    ],
+    [
+      53944,
+      332,
+      -138.5,
+      -97.0
+    ],
+    [
+      54276,
+      252,
+      -96.0,
+      -97.0
+    ],
+    [
+      54528,
+      252,
+      13.5,
+      -97.0
+    ],
+    [
+      54780,
+      332,
+      83.0,
+      -96.0
+    ],
+    [
+      55112,
+      252,
+      137.5,
+      -96.0
+    ],
+    [
+      55364,
+      252,
+      66.0,
+      -95.5
+    ],
+    [
+      55616,
+      252,
+      -149.0,
+      -94.0
+    ],
+    [
+      55868,
+      332,
+      -103.5,
+      -93.5
+    ],
+    [
+      56200,
+      252,
+      -110.0,
+      -93.0
+    ],
+    [
+      56452,
+      412,
+      119.0,
+      -93.0
+    ],
+    [
+      56864,
+      412,
+      129.0,
+      -93.0
+    ],
+    [
+      57276,
+      252,
+      -158.5,
+      -91.5
+    ],
+    [
+      57528,
+      252,
+      64.5,
+      -91.5
+    ],
+    [
+      57780,
+      412,
+      71.0,
+      -91.5
+    ],
+    [
+      58192,
+      252,
+      150.0,
+      -91.5
+    ],
+    [
+      58444,
+      412,
+      -103.5,
+      -90.5
+    ],
+    [
+      58856,
+      332,
+      156.0,
+      -90.0
+    ],
+    [
+      59188,
+      412,
+      -167.5,
+      -88.5
+    ],
+    [
+      59600,
+      332,
+      157.5,
+      -87.5
+    ],
+    [
+      59932,
+      412,
+      -92.5,
+      -86.5
+    ],
+    [
+      60344,
+      412,
+      77.0,
+      -86.0
+    ],
+    [
+      60756,
+      412,
+      82.5,
+      -83.0
+    ],
+    [
+      61168,
+      252,
+      147.0,
+      -83.0
+    ],
+    [
+      61420,
+      412,
+      141.5,
+      -82.0
+    ],
+    [
+      61832,
+      252,
+      -176.0,
+      -81.5
+    ],
+    [
+      62084,
+      332,
+      24.0,
+      -79.5
+    ],
+    [
+      62416,
+      412,
+      110.5,
+      -78.0
+    ],
+    [
+      62828,
+      412,
+      -98.5,
+      -77.5
+    ],
+    [
+      63240,
+      252,
+      18.5,
+      -77.5
+    ],
+    [
+      63492,
+      412,
+      -89.5,
+      -77.0
+    ],
+    [
+      63904,
+      252,
+      107.0,
+      -77.0
+    ],
+    [
+      64156,
+      412,
+      121.0,
+      -77.0
+    ],
+    [
+      64568,
+      332,
+      -110.5,
+      -75.5
+    ],
+    [
+      64900,
+      252,
+      125.5,
+      -75.5
+    ],
+    [
+      65152,
+      252,
+      -180.0,
+      -74.5
+    ],
+    [
+      65404,
+      332,
+      26.5,
+      -73.0
+    ],
+    [
+      65736,
+      332,
+      63.0,
+      -72.5
+    ],
+    [
+      66068,
+      332,
+      93.5,
+      -72.5
+    ],
+    [
+      66400,
+      332,
+      17.5,
+      -72.0
+    ],
+    [
+      66732,
+      332,
+      180.0,
+      -72.0
+    ],
+    [
+      67064,
+      252,
+      56.0,
+      -71.5
+    ],
+    [
+      67316,
+      332,
+      89.0,
+      -70.5
+    ],
+    [
+      67648,
+      412,
+      -110.0,
+      -70.0
+    ],
+    [
+      68060,
+      412,
+      26.0,
+      -70.0
+    ],
+    [
+      68472,
+      252,
+      72.5,
+      -70.0
+    ],
+    [
+      68724,
+      332,
+      162.0,
+      -70.0
+    ],
+    [
+      69056,
+      412,
+      172.5,
+      -70.0
+    ],
+    [
+      69468,
+      412,
+      -95.5,
+      -68.0
+    ],
+    [
+      69880,
+      252,
+      166.0,
+      -67.5
+    ],
+    [
+      70132,
+      412,
+      180.0,
+      -67.5
+    ],
+    [
+      70544,
+      252,
+      -108.0,
+      -67.0
+    ],
+    [
+      70796,
+      332,
+      -180.0,
+      -66.5
+    ],
+    [
+      71128,
+      252,
+      -87.0,
+      -65.0
+    ],
+    [
+      71380,
+      412,
+      148.5,
+      -65.0
+    ],
+    [
+      71792,
+      252,
+      165.0,
+      -65.0
+    ],
+    [
+      72044,
+      252,
+      -1.0,
+      -64.5
+    ],
+    [
+      72296,
+      248,
+      -37.0,
+      -63.0
+    ],
+    [
+      72544,
+      252,
+      19.0,
+      -62.5
+    ],
+    [
+      72796,
+      252,
+      -17.5,
+      -62.0
+    ],
+    [
+      73048,
+      412,
+      7.5,
+      -62.0
+    ],
+    [
+      73460,
+      252,
+      55.0,
+      -61.5
+    ],
+    [
+      73712,
+      252,
+      11.5,
+      -60.5
+    ],
+    [
+      73964,
+      332,
+      103.0,
+      -60.0
+    ],
+    [
+      74296,
+      412,
+      136.0,
+      -60.0
+    ],
+    [
+      74708,
+      252,
+      -94.0,
+      -59.0
+    ],
+    [
+      74960,
+      412,
+      -51.5,
+      -59.0
+    ],
+    [
+      75372,
+      332,
+      -29.0,
+      -59.0
+    ],
+    [
+      75704,
+      332,
+      143.0,
+      -59.0
+    ],
+    [
+      76036,
+      332,
+      -107.0,
+      -58.5
+    ],
+    [
+      76368,
+      252,
+      32.5,
+      -58.5
+    ],
+    [
+      76620,
+      332,
+      97.5,
+      -57.5
+    ],
+    [
+      76952,
+      252,
+      -74.0,
+      -57.0
+    ],
+    [
+      77204,
+      252,
+      175.0,
+      -56.5
+    ],
+    [
+      77456,
+      252,
+      -84.0,
+      -56.0
+    ],
+    [
+      77708,
+      412,
+      -44.5,
+      -56.0
+    ],
+    [
+      78120,
+      412,
+      121.5,
+      -55.0
+    ],
+    [
+      78532,
+      412,
+      -57.5,
+      -54.0
+    ],
+    [
+      78944,
+      252,
+      110.5,
+      -54.0
+    ],
+    [
+      79196,
+      332,
+      74.0,
+      -52.0
+    ],
+    [
+      79528,
+      412,
+      -0.5,
+      -50.0
+    ],
+    [
+      79940,
+      412,
+      84.5,
+      -49.5
+    ],
+    [
+      80352,
+      252,
+      -34.0,
+      -49.0
+    ],
+    [
+      80604,
+      332,
+      100.5,
+      -48.5
+    ],
+    [
+      80936,
+      252,
+      -91.5,
+      -48.0
+    ],
+    [
+      81188,
+      252,
+      -28.0,
+      -48.0
+    ],
+    [
+      81440,
+      412,
+      -3.0,
+      -48.0
+    ],
+    [
+      81852,
+      412,
+      69.0,
+      -47.5
+    ],
+    [
+      82264,
+      332,
+      167.0,
+      -47.5
+    ],
+    [
+      82596,
+      332,
+      -104.5,
+      -47.0
+    ],
+    [
+      82928,
+      332,
+      -64.0,
+      -46.5
+    ],
+    [
+      83260,
+      332,
+      173.0,
+      -46.5
+    ],
+    [
+      83592,
+      412,
+      -77.5,
+      -46.0
+    ],
+    [
+      84004,
+      412,
+      -49.0,
+      -46.0
+    ],
+    [
+      84416,
+      252,
+      74.5,
+      -46.0
+    ],
+    [
+      84668,
+      252,
+      87.5,
+      -45.5
+    ],
+    [
+      84920,
+      412,
+      68.0,
+      -45.0
+    ],
+    [
+      85332,
+      332,
+      62.5,
+      -43.5
+    ],
+    [
+      85664,
+      252,
+      121.5,
+      -43.5
+    ],
+    [
+      85916,
+      332,
+      180.0,
+      -43.0
+    ],
+    [
+      86248,
+      252,
+      -67.0,
+      -42.5
+    ],
+    [
+      86500,
+      412,
+      171.0,
+      -41.0
+    ],
+    [
+      86912,
+      252,
+      -29.5,
+      -40.0
+    ],
+    [
+      87164,
+      332,
+      70.0,
+      -40.0
+    ],
+    [
+      87496,
+      412,
+      -43.0,
+      -39.5
+    ],
+    [
+      87908,
+      252,
+      63.5,
+      -38.5
+    ],
+    [
+      88160,
+      412,
+      66.5,
+      -38.5
+    ],
+    [
+      88572,
+      332,
+      -89.5,
+      -38.0
+    ],
+    [
+      88904,
+      332,
+      170.0,
+      -36.5
+    ],
+    [
+      89236,
+      412,
+      119.5,
+      -36.0
+    ],
+    [
+      89648,
+      412,
+      -81.5,
+      -35.0
+    ],
+    [
+      90060,
+      252,
+      38.0,
+      -34.5
+    ],
+    [
+      90312,
+      332,
+      -56.0,
+      -34.0
+    ],
+    [
+      90644,
+      412,
+      32.5,
+      -34.0
+    ],
+    [
+      91056,
+      412,
+      -70.5,
+      -33.5
+    ],
+    [
+      91468,
+      332,
+      -63.5,
+      -31.5
+    ],
+    [
+      91800,
+      332,
+      32.0,
+      -30.0
+    ],
+    [
+      92132,
+      332,
+      124.0,
+      -29.0
+    ],
+    [
+      92464,
+      332,
+      180.0,
+      -28.5
+    ],
+    [
+      92796,
+      412,
+      -87.0,
+      -28.0
+    ],
+    [
+      93208,
+      332,
+      175.0,
+      -28.0
+    ],
+    [
+      93540,
+      252,
+      8.0,
+      -27.5
+    ],
+    [
+      93792,
+      224,
+      -2.5,
+      -27.0
+    ],
+    [
+      94016,
+      252,
+      172.5,
+      -22.5
+    ],
+    [
+      94268,
+      252,
+      178.5,
+      -22.5
+    ],
+    [
+      94520,
+      224,
+      -21.5,
+      -20.5
+    ],
+    [
+      94744,
+      412,
+      -45.5,
+      -18.5
+    ],
+    [
+      95156,
+      412,
+      -36.5,
+      -17.0
+    ],
+    [
+      95568,
+      412,
+      -44.0,
+      -15.5
+    ],
+    [
+      95980,
+      332,
+      129.0,
+      -15.5
+    ],
+    [
+      96312,
+      412,
+      -32.0,
+      -15.0
+    ],
+    [
+      96724,
+      332,
+      176.0,
+      -15.0
+    ],
+    [
+      97056,
+      412,
+      -38.5,
+      -14.0
+    ],
+    [
+      97468,
+      252,
+      172.0,
+      -13.5
+    ],
+    [
+      97720,
+      332,
+      38.5,
+      -11.0
+    ],
+    [
+      98052,
+      412,
+      -54.0,
+      -10.0
+    ],
+    [
+      98464,
+      332,
+      -56.5,
+      -9.5
+    ],
+    [
+      98796,
+      412,
+      88.0,
+      -7.5
+    ],
+    [
+      99208,
+      332,
+      -66.0,
+      -5.0
+    ],
+    [
+      99540,
+      252,
+      -94.5,
+      -3.0
+    ],
+    [
+      99792,
+      252,
+      90.5,
+      -1.0
+    ],
+    [
+      100044,
+      252,
+      -81.5,
+      -0.5
+    ],
+    [
+      100296,
+      332,
+      -66.5,
+      2.0
+    ],
+    [
+      100628,
+      412,
+      -89.5,
+      3.0
+    ],
+    [
+      101040,
+      332,
+      -116.5,
+      4.5
+    ],
+    [
+      101372,
+      332,
+      -151.5,
+      5.5
+    ],
+    [
+      101704,
+      412,
+      -96.0,
+      5.5
+    ],
+    [
+      102116,
+      332,
+      -125.0,
+      7.5
+    ],
+    [
+      102448,
+      252,
+      14.0,
+      8.0
+    ],
+    [
+      102700,
+      252,
+      25.0,
+      8.0
+    ],
+    [
+      102952,
+      252,
+      -148.0,
+      8.5
+    ],
+    [
+      103204,
+      252,
+      -73.5,
+      8.5
+    ],
+    [
+      103456,
+      412,
+      -145.0,
+      11.0
+    ],
+    [
+      103868,
+      332,
+      -88.5,
+      12.5
+    ],
+    [
+      104200,
+      252,
+      -73.0,
+      12.5
+    ],
+    [
+      104452,
+      332,
+      -133.0,
+      13.0
+    ],
+    [
+      104784,
+      412,
+      -101.5,
+      13.0
+    ],
+    [
+      105196,
+      252,
+      15.5,
+      14.0
+    ],
+    [
+      105448,
+      412,
+      -85.0,
+      14.5
+    ],
+    [
+      105860,
+      332,
+      -131.0,
+      15.5
+    ],
+    [
+      106192,
+      412,
+      -72.0,
+      16.0
+    ],
+    [
+      106604,
+      332,
+      40.5,
+      16.0
+    ],
+    [
+      106936,
+      332,
+      -165.5,
+      16.5
+    ],
+    [
+      107268,
+      252,
+      -95.0,
+      17.0
+    ],
+    [
+      107520,
+      332,
+      -19.5,
+      18.5
+    ],
+    [
+      107852,
+      412,
+      27.5,
+      18.5
+    ],
+    [
+      108264,
+      412,
+      -89.5,
+      19.5
+    ],
+    [
+      108676,
+      332,
+      -172.0,
+      20.5
+    ],
+    [
+      109008,
+      252,
+      -60.5,
+      21.0
+    ],
+    [
+      109260,
+      412,
+      -114.0,
+      21.5
+    ],
+    [
+      109672,
+      332,
+      -39.0,
+      21.5
+    ],
+    [
+      110004,
+      412,
+      -26.5,
+      21.5
+    ],
+    [
+      110416,
+      412,
+      -142.5,
+      22.0
+    ],
+    [
+      110828,
+      252,
+      -107.5,
+      23.0
+    ],
+    [
+      111080,
+      252,
+      -47.0,
+      23.0
+    ],
+    [
+      111332,
+      332,
+      -173.0,
+      23.5
+    ],
+    [
+      111664,
+      332,
+      -102.5,
+      24.0
+    ],
+    [
+      111996,
+      332,
+      162.0,
+      24.0
+    ],
+    [
+      112328,
+      332,
+      -127.5,
+      24.5
+    ],
+    [
+      112660,
+      332,
+      152.0,
+      24.5
+    ],
+    [
+      112992,
+      252,
+      -159.5,
+      25.5
+    ],
+    [
+      113244,
+      252,
+      -120.5,
+      25.5
+    ],
+    [
+      113496,
+      332,
+      28.5,
+      25.5
+    ],
+    [
+      113828,
+      332,
+      -111.0,
+      26.5
+    ],
+    [
+      114160,
+      332,
+      175.0,
+      26.5
+    ],
+    [
+      114492,
+      412,
+      -168.5,
+      27.5
+    ],
+    [
+      114904,
+      412,
+      -146.5,
+      28.0
+    ],
+    [
+      115316,
+      412,
+      54.5,
+      28.0
+    ],
+    [
+      115728,
+      412,
+      144.0,
+      28.0
+    ],
+    [
+      116140,
+      412,
+      18.0,
+      28.5
+    ],
+    [
+      116552,
+      412,
+      -178.5,
+      29.0
+    ],
+    [
+      116964,
+      332,
+      -109.0,
+      29.0
+    ],
+    [
+      117296,
+      332,
+      89.5,
+      29.0
+    ],
+    [
+      117628,
+      252,
+      -76.0,
+      29.5
+    ],
+    [
+      117880,
+      412,
+      -90.5,
+      30.0
+    ],
+    [
+      118292,
+      252,
+      -165.5,
+      30.5
+    ],
+    [
+      118544,
+      412,
+      -153.5,
+      30.5
+    ],
+    [
+      118956,
+      332,
+      -101.5,
+      30.5
+    ],
+    [
+      119288,
+      332,
+      -15.5,
+      30.5
+    ],
+    [
+      119620,
+      412,
+      133.5,
+      30.5
+    ],
+    [
+      120032,
+      412,
+      -174.0,
+      31.0
+    ],
+    [
+      120444,
+      252,
+      55.5,
+      31.5
+    ],
+    [
+      120696,
+      332,
+      -71.0,
+      32.0
+    ],
+    [
+      121028,
+      252,
+      -170.0,
+      32.5
+    ],
+    [
+      121280,
+      412,
+      -60.0,
+      32.5
+    ],
+    [
+      121692,
+      332,
+      -96.5,
+      33.0
+    ],
+    [
+      122024,
+      252,
+      -85.5,
+      33.0
+    ],
+    [
+      122276,
+      412,
+      -64.0,
+      33.0
+    ],
+    [
+      122688,
+      412,
+      163.0,
+      33.0
+    ],
+    [
+      123100,
+      332,
+      169.0,
+      33.0
+    ],
+    [
+      123432,
+      412,
+      91.0,
+      33.5
+    ],
+    [
+      123844,
+      332,
+      126.5,
+      33.5
+    ],
+    [
+      124176,
+      332,
+      68.5,
+      34.0
+    ],
+    [
+      124508,
+      412,
+      54.5,
+      34.5
+    ],
+    [
+      124920,
+      252,
+      122.5,
+      35.0
+    ],
+    [
+      125172,
+      252,
+      32.0,
+      35.5
+    ],
+    [
+      125424,
+      332,
+      -126.0,
+      36.5
+    ],
+    [
+      125756,
+      252,
+      92.0,
+      36.5
+    ],
+    [
+      126008,
+      252,
+      -136.0,
+      37.0
+    ],
+    [
+      126260,
+      224,
+      -17.0,
+      37.5
+    ],
+    [
+      126484,
+      412,
+      -21.5,
+      38.0
+    ],
+    [
+      126896,
+      252,
+      172.0,
+      38.0
+    ],
+    [
+      127148,
+      412,
+      -113.5,
+      38.5
+    ],
+    [
+      127560,
+      224,
+      -147.0,
+      39.0
+    ],
+    [
+      127784,
+      332,
+      -85.5,
+      39.5
+    ],
+    [
+      128116,
+      252,
+      92.5,
+      40.5
+    ],
+    [
+      128368,
+      412,
+      -76.0,
+      41.0
+    ],
+    [
+      128780,
+      332,
+      -72.0,
+      41.0
+    ],
+    [
+      129112,
+      252,
+      -158.0,
+      41.5
+    ],
+    [
+      129364,
+      252,
+      -102.5,
+      41.5
+    ],
+    [
+      129616,
+      332,
+      55.0,
+      41.5
+    ],
+    [
+      129948,
+      252,
+      -13.0,
+      43.0
+    ],
+    [
+      130200,
+      332,
+      -58.0,
+      44.0
+    ],
+    [
+      130532,
+      332,
+      -50.0,
+      44.0
+    ],
+    [
+      130864,
+      412,
+      173.0,
+      44.0
+    ],
+    [
+      131276,
+      252,
+      -92.0,
+      46.0
+    ],
+    [
+      131528,
+      332,
+      -25.0,
+      47.5
+    ],
+    [
+      131860,
+      252,
+      113.0,
+      47.5
+    ],
+    [
+      132112,
+      252,
+      -7.5,
+      48.0
+    ],
+    [
+      132364,
+      252,
+      -137.5,
+      49.5
+    ],
+    [
+      132616,
+      332,
+      118.5,
+      49.5
+    ],
+    [
+      132948,
+      212,
+      -130.0,
+      50.5
+    ],
+    [
+      133160,
+      412,
+      -116.5,
+      50.5
+    ],
+    [
+      133572,
+      252,
+      -123.5,
+      51.0
+    ],
+    [
+      133824,
+      412,
+      -49.0,
+      51.0
+    ],
+    [
+      134236,
+      332,
+      -34.5,
+      51.5
+    ],
+    [
+      134568,
+      252,
+      -141.5,
+      52.0
+    ],
+    [
+      134820,
+      412,
+      -82.0,
+      52.0
+    ],
+    [
+      135232,
+      252,
+      -64.0,
+      52.5
+    ],
+    [
+      135484,
+      332,
+      -111.5,
+      53.0
+    ],
+    [
+      135816,
+      252,
+      36.0,
+      53.5
+    ],
+    [
+      136068,
+      252,
+      -43.0,
+      54.0
+    ],
+    [
+      136320,
+      332,
+      -60.0,
+      54.5
+    ],
+    [
+      136652,
+      252,
+      -154.0,
+      55.0
+    ],
+    [
+      136904,
+      332,
+      -145.5,
+      55.5
+    ],
+    [
+      137236,
+      412,
+      -134.0,
+      55.5
+    ],
+    [
+      137648,
+      412,
+      -102.5,
+      55.5
+    ],
+    [
+      138060,
+      412,
+      17.5,
+      55.5
+    ],
+    [
+      138472,
+      252,
+      55.0,
+      55.5
+    ],
+    [
+      138724,
+      332,
+      21.0,
+      56.0
+    ],
+    [
+      139056,
+      412,
+      176.0,
+      57.0
+    ],
+    [
+      139468,
+      252,
+      -88.5,
+      58.0
+    ],
+    [
+      139720,
+      412,
+      12.5,
+      58.5
+    ],
+    [
+      140132,
+      332,
+      -97.0,
+      59.0
+    ],
+    [
+      140464,
+      332,
+      -73.0,
+      59.5
+    ],
+    [
+      140796,
+      332,
+      -117.0,
+      60.5
+    ],
+    [
+      141128,
+      412,
+      54.5,
+      62.0
+    ],
+    [
+      141540,
+      252,
+      -122.0,
+      62.5
+    ],
+    [
+      141792,
+      252,
+      -137.0,
+      63.0
+    ],
+    [
+      142044,
+      332,
+      39.0,
+      63.0
+    ],
+    [
+      142376,
+      412,
+      -126.0,
+      63.5
+    ],
+    [
+      142788,
+      332,
+      -134.0,
+      64.0
+    ],
+    [
+      143120,
+      332,
+      -92.0,
+      64.0
+    ],
+    [
+      143452,
+      412,
+      95.5,
+      64.0
+    ],
+    [
+      143864,
+      252,
+      -84.5,
+      64.5
+    ],
+    [
+      144116,
+      252,
+      -88.5,
+      66.0
+    ],
+    [
+      144368,
+      412,
+      -81.0,
+      66.0
+    ],
+    [
+      144780,
+      252,
+      55.0,
+      66.0
+    ],
+    [
+      145032,
+      252,
+      110.0,
+      66.0
+    ],
+    [
+      145284,
+      332,
+      -130.0,
+      66.5
+    ],
+    [
+      145616,
+      332,
+      -135.0,
+      67.0
+    ],
+    [
+      145948,
+      412,
+      -65.0,
+      68.5
+    ],
+    [
+      146360,
+      332,
+      95.0,
+      68.5
+    ],
+    [
+      146692,
+      412,
+      -43.5,
+      69.5
+    ],
+    [
+      147104,
+      412,
+      39.5,
+      69.5
+    ],
+    [
+      147516,
+      332,
+      -77.5,
+      70.0
+    ],
+    [
+      147848,
+      412,
+      -130.5,
+      70.5
+    ],
+    [
+      148260,
+      332,
+      -104.5,
+      71.0
+    ],
+    [
+      148592,
+      252,
+      -90.0,
+      72.0
+    ],
+    [
+      148844,
+      332,
+      -164.5,
+      73.0
+    ],
+    [
+      149176,
+      252,
+      -97.5,
+      73.0
+    ],
+    [
+      149428,
+      412,
+      -42.5,
+      73.0
+    ],
+    [
+      149840,
+      252,
+      180.0,
+      73.0
+    ],
+    [
+      150092,
+      248,
+      -81.0,
+      73.5
+    ],
+    [
+      150340,
+      252,
+      -131.0,
+      75.0
+    ],
+    [
+      150592,
+      252,
+      -74.0,
+      75.0
+    ],
+    [
+      150844,
+      332,
+      69.5,
+      75.0
+    ],
+    [
+      151176,
+      332,
+      -107.5,
+      76.5
+    ],
+    [
+      151508,
+      252,
+      86.0,
+      77.0
+    ],
+    [
+      151760,
+      332,
+      -180.0,
+      78.0
+    ],
+    [
+      152092,
+      412,
+      -123.5,
+      78.5
+    ],
+    [
+      152504,
+      252,
+      -116.5,
+      78.5
+    ],
+    [
+      152756,
+      252,
+      -132.0,
+      79.0
+    ],
+    [
+      153008,
+      412,
+      -79.0,
+      79.0
+    ],
+    [
+      153420,
+      412,
+      -58.5,
+      80.0
+    ],
+    [
+      153832,
+      412,
+      -128.5,
+      81.0
+    ],
+    [
+      154244,
+      252,
+      -36.0,
+      82.5
+    ],
+    [
+      154496,
+      212,
+      -78.5,
+      84.5
+    ],
+    [
+      154708,
+      332,
+      59.0,
+      84.5
+    ],
+    [
+      155040,
+      252,
+      -73.0,
+      85.0
+    ],
+    [
+      155292,
+      332,
+      116.5,
+      87.5
+    ],
+    [
+      155624,
+      332,
+      -43.5,
+      88.5
+    ],
+    [
+      155956,
+      412,
+      -77.5,
+      89.5
+    ],
+    [
+      156368,
+      252,
+      -72.5,
+      89.5
+    ],
+    [
+      156620,
+      412,
+      -161.0,
+      90.0
+    ],
+    [
+      157032,
+      332,
+      -180.0,
+      90.5
+    ],
+    [
+      157364,
+      252,
+      -54.0,
+      91.0
+    ],
+    [
+      157616,
+      332,
+      60.5,
+      91.0
+    ],
+    [
+      157948,
+      252,
+      -71.5,
+      92.5
+    ],
+    [
+      158200,
+      412,
+      -64.0,
+      93.5
+    ],
+    [
+      158612,
+      412,
+      -160.5,
+      96.5
+    ],
+    [
+      159024,
+      224,
+      -75.5,
+      97.0
+    ],
+    [
+      159248,
+      412,
+      -68.5,
+      97.5
+    ],
+    [
+      159660,
+      252,
+      -65.0,
+      101.0
+    ],
+    [
+      159912,
+      412,
+      40.5,
+      102.0
+    ],
+    [
+      160324,
+      332,
+      -159.0,
+      103.0
+    ],
+    [
+      160656,
+      412,
+      80.0,
+      103.5
+    ],
+    [
+      161068,
+      252,
+      -73.5,
+      104.5
+    ],
+    [
+      161320,
+      332,
+      76.5,
+      105.0
+    ],
+    [
+      161652,
+      332,
+      133.0,
+      105.0
+    ],
+    [
+      161984,
+      332,
+      66.5,
+      108.5
+    ],
+    [
+      162316,
+      332,
+      157.5,
+      108.5
+    ],
+    [
+      162648,
+      252,
+      61.5,
+      109.0
+    ],
+    [
+      162900,
+      252,
+      120.5,
+      110.0
+    ],
+    [
+      163152,
+      252,
+      -156.5,
+      110.5
+    ],
+    [
+      163404,
+      332,
+      129.5,
+      112.0
+    ],
+    [
+      163736,
+      332,
+      72.0,
+      112.5
+    ],
+    [
+      164068,
+      252,
+      126.5,
+      112.5
+    ],
+    [
+      164320,
+      332,
+      45.0,
+      113.5
+    ],
+    [
+      164652,
+      332,
+      -66.0,
+      114.0
+    ],
+    [
+      164984,
+      252,
+      121.5,
+      114.0
+    ],
+    [
+      165236,
+      252,
+      154.5,
+      114.5
+    ],
+    [
+      165488,
+      332,
+      73.5,
+      115.5
+    ],
+    [
+      165820,
+      332,
+      165.0,
+      115.5
+    ],
+    [
+      166152,
+      412,
+      159.0,
+      116.0
+    ],
+    [
+      166564,
+      412,
+      -154.5,
+      116.5
+    ],
+    [
+      166976,
+      252,
+      168.0,
+      116.5
+    ],
+    [
+      167228,
+      252,
+      175.0,
+      117.0
+    ],
+    [
+      167480,
+      252,
+      68.5,
+      118.5
+    ],
+    [
+      167732,
+      332,
+      -63.0,
+      119.0
+    ],
+    [
+      168064,
+      252,
+      121.0,
+      119.0
+    ],
+    [
+      168316,
+      252,
+      64.0,
+      120.5
+    ],
+    [
+      168568,
+      332,
+      -69.5,
+      121.0
+    ],
+    [
+      168900,
+      252,
+      152.0,
+      121.0
+    ],
+    [
+      169152,
+      412,
+      -46.0,
+      121.5
+    ],
+    [
+      169564,
+      252,
+      -57.5,
+      122.5
+    ],
+    [
+      169816,
+      412,
+      -63.0,
+      123.0
+    ],
+    [
+      170228,
+      252,
+      -154.0,
+      123.5
+    ],
+    [
+      170480,
+      412,
+      -23.0,
+      126.0
+    ],
+    [
+      170892,
+      252,
+      154.0,
+      126.0
+    ],
+    [
+      171144,
+      412,
+      53.0,
+      126.5
+    ],
+    [
+      171556,
+      332,
+      50.5,
+      129.5
+    ],
+    [
+      171888,
+      252,
+      -19.5,
+      131.5
+    ],
+    [
+      172140,
+      412,
+      72.5,
+      133.5
+    ],
+    [
+      172552,
+      252,
+      -59.5,
+      134.0
+    ],
+    [
+      172804,
+      412,
+      -42.5,
+      134.5
+    ],
+    [
+      173216,
+      332,
+      118.0,
+      135.0
+    ],
+    [
+      173548,
+      332,
+      -104.5,
+      137.0
+    ],
+    [
+      173880,
+      412,
+      -63.5,
+      138.5
+    ],
+    [
+      174292,
+      332,
+      -57.0,
+      139.0
+    ],
+    [
+      174624,
+      332,
+      104.0,
+      139.0
+    ],
+    [
+      174956,
+      412,
+      51.5,
+      139.5
+    ],
+    [
+      175368,
+      412,
+      58.5,
+      140.0
+    ],
+    [
+      175780,
+      332,
+      -161.0,
+      140.5
+    ],
+    [
+      176112,
+      412,
+      -100.0,
+      141.0
+    ],
+    [
+      176524,
+      252,
+      94.0,
+      141.0
+    ],
+    [
+      176776,
+      412,
+      -52.0,
+      141.5
+    ],
+    [
+      177188,
+      332,
+      -29.0,
+      141.5
+    ],
+    [
+      177520,
+      332,
+      91.0,
+      141.5
+    ],
+    [
+      177852,
+      252,
+      -172.0,
+      142.0
+    ],
+    [
+      178104,
+      252,
+      -1.5,
+      142.0
+    ],
+    [
+      178356,
+      412,
+      -103.5,
+      143.0
+    ],
+    [
+      178768,
+      332,
+      -57.5,
+      144.0
+    ],
+    [
+      179100,
+      332,
+      -40.5,
+      144.0
+    ],
+    [
+      179432,
+      252,
+      -17.5,
+      144.5
+    ],
+    [
+      179684,
+      252,
+      -4.5,
+      144.5
+    ],
+    [
+      179936,
+      412,
+      -180.0,
+      145.0
+    ],
+    [
+      180348,
+      332,
+      -51.0,
+      145.5
+    ],
+    [
+      180680,
+      412,
+      76.0,
+      145.5
+    ],
+    [
+      181092,
+      412,
+      -1.5,
+      146.0
+    ],
+    [
+      181504,
+      236,
+      -62.0,
+      147.5
+    ],
+    [
+      181740,
+      252,
+      70.5,
+      147.5
+    ],
+    [
+      181992,
+      412,
+      87.5,
+      148.0
+    ],
+    [
+      182404,
+      412,
+      -15.0,
+      148.5
+    ],
+    [
+      182816,
+      332,
+      -57.5,
+      149.5
+    ],
+    [
+      183148,
+      412,
+      90.0,
+      149.5
+    ],
+    [
+      183560,
+      332,
+      94.5,
+      149.5
+    ],
+    [
+      183892,
+      332,
+      -17.5,
+      150.0
+    ],
+    [
+      184224,
+      332,
+      70.5,
+      150.5
+    ],
+    [
+      184556,
+      332,
+      -162.5,
+      152.0
+    ],
+    [
+      184888,
+      412,
+      -155.5,
+      152.0
+    ],
+    [
+      185300,
+      412,
+      79.0,
+      152.5
+    ],
+    [
+      185712,
+      332,
+      165.5,
+      152.5
+    ],
+    [
+      186044,
+      412,
+      105.5,
+      153.0
+    ],
+    [
+      186456,
+      252,
+      178.0,
+      153.0
+    ],
+    [
+      186708,
+      252,
+      -54.0,
+      153.5
+    ],
+    [
+      186960,
+      252,
+      74.5,
+      153.5
+    ],
+    [
+      187212,
+      332,
+      123.0,
+      153.5
+    ],
+    [
+      187544,
+      332,
+      174.5,
+      154.0
+    ],
+    [
+      187876,
+      412,
+      -174.0,
+      154.5
+    ],
+    [
+      188288,
+      252,
+      137.5,
+      154.5
+    ],
+    [
+      188540,
+      412,
+      -37.5,
+      155.0
+    ],
+    [
+      188952,
+      412,
+      87.5,
+      155.0
+    ],
+    [
+      189364,
+      332,
+      111.0,
+      155.5
+    ],
+    [
+      189696,
+      412,
+      -47.5,
+      156.0
+    ],
+    [
+      190108,
+      252,
+      -17.0,
+      156.0
+    ],
+    [
+      190360,
+      332,
+      150.5,
+      156.0
+    ],
+    [
+      190692,
+      252,
+      133.0,
+      156.5
+    ],
+    [
+      190944,
+      252,
+      145.0,
+      157.0
+    ],
+    [
+      191196,
+      252,
+      -20.5,
+      159.0
+    ],
+    [
+      191448,
+      332,
+      -57.0,
+      159.5
+    ],
+    [
+      191780,
+      412,
+      -142.0,
+      160.0
+    ],
+    [
+      192192,
+      252,
+      -12.5,
+      160.0
+    ],
+    [
+      192444,
+      332,
+      -47.0,
+      161.5
+    ],
+    [
+      192776,
+      332,
+      115.5,
+      161.5
+    ],
+    [
+      193108,
+      332,
+      124.5,
+      161.5
+    ],
+    [
+      193440,
+      412,
+      136.5,
+      161.5
+    ],
+    [
+      193852,
+      332,
+      169.0,
+      161.5
+    ],
+    [
+      194184,
+      332,
+      -180.0,
+      162.5
+    ],
+    [
+      194516,
+      332,
+      -22.5,
+      162.5
+    ],
+    [
+      194848,
+      252,
+      79.5,
+      162.5
+    ],
+    [
+      195100,
+      332,
+      145.5,
+      163.0
+    ],
+    [
+      195432,
+      412,
+      -15.0,
+      164.0
+    ],
+    [
+      195844,
+      252,
+      -10.5,
+      165.0
+    ],
+    [
+      196096,
+      412,
+      -52.5,
+      165.5
+    ],
+    [
+      196508,
+      252,
+      124.0,
+      165.5
+    ],
+    [
+      196760,
+      412,
+      -34.5,
+      166.0
+    ],
+    [
+      197172,
+      412,
+      120.0,
+      166.0
+    ],
+    [
+      197584,
+      332,
+      105.5,
+      166.5
+    ],
+    [
+      197916,
+      412,
+      180.0,
+      166.5
+    ],
+    [
+      198328,
+      332,
+      -23.5,
+      167.5
+    ],
+    [
+      198660,
+      412,
+      81.5,
+      168.0
+    ],
+    [
+      199072,
+      412,
+      109.5,
+      168.0
+    ],
+    [
+      199484,
+      332,
+      -56.0,
+      169.5
+    ],
+    [
+      199816,
+      412,
+      180.0,
+      170.0
+    ],
+    [
+      200228,
+      412,
+      -20.0,
+      170.5
+    ],
+    [
+      200640,
+      412,
+      99.0,
+      172.5
+    ],
+    [
+      201052,
+      252,
+      109.0,
+      172.5
+    ],
+    [
+      201304,
+      236,
+      -138.5,
+      173.0
+    ],
+    [
+      201540,
+      252,
+      -54.5,
+      173.5
+    ],
+    [
+      201792,
+      412,
+      -50.0,
+      173.5
+    ],
+    [
+      202204,
+      252,
+      104.0,
+      174.5
+    ],
+    [
+      202456,
+      412,
+      -17.0,
+      175.5
+    ],
+    [
+      202868,
+      332,
+      -32.0,
+      176.5
+    ],
+    [
+      203200,
+      332,
+      100.5,
+      176.5
+    ],
+    [
+      203532,
+      252,
+      -94.0,
+      178.5
+    ],
+    [
+      203784,
+      412,
+      -52.5,
+      180.0
+    ],
+    [
+      204196,
+      332,
+      -7.5,
+      180.0
+    ],
+    [
+      204528,
+      332,
+      62.5,
+      180.0
+    ],
+    [
+      204860,
+      252,
+      67.0,
+      180.0
+    ],
+    [
+      205112,
+      412,
+      84.5,
+      180.0
+    ]
+  ],
+  "trees": {
+    "broadleaf": 607,
+    "conifer": 0,
+    "palm": 15
+  },
+  "prop_index": [
+    [
+      0,
+      50,
+      -133.16,
+      -94.28
+    ],
+    [
+      50,
+      50,
+      -11.22,
+      -116.37
+    ],
+    [
+      100,
+      20,
+      64.47,
+      -43.96
+    ],
+    [
+      120,
+      20,
+      -169.73,
+      15.68
+    ],
+    [
+      140,
+      20,
+      -159.2,
+      0.92
+    ],
+    [
+      160,
+      20,
+      59.34,
+      -57.72
+    ],
+    [
+      180,
+      50,
+      55.53,
+      -134.8
+    ],
+    [
+      230,
+      50,
+      62.74,
+      -135.81
+    ],
+    [
+      280,
+      40,
+      169.3,
+      -116.91
+    ],
+    [
+      320,
+      10,
+      171.25,
+      -106.88
+    ],
+    [
+      330,
+      10,
+      171.73,
+      -104.93
+    ],
+    [
+      340,
+      30,
+      176.75,
+      -160.62
+    ],
+    [
+      370,
+      30,
+      175.97,
+      -163.22
+    ],
+    [
+      400,
+      30,
+      -155.47,
+      -162.42
+    ],
+    [
+      430,
+      30,
+      -111.62,
+      -170.57
+    ],
+    [
+      460,
+      30,
+      -73.62,
+      -165.77
+    ],
+    [
+      490,
+      30,
+      -49.13,
+      -172.11
+    ],
+    [
+      520,
+      30,
+      -127.28,
+      -151.26
+    ],
+    [
+      550,
+      30,
+      -92.39,
+      -161.19
+    ],
+    [
+      580,
+      40,
+      121.9,
+      -110.09
+    ],
+    [
+      620,
+      40,
+      -95.36,
+      -160.03
+    ],
+    [
+      660,
+      40,
+      -90.82,
+      -160.7
+    ],
+    [
+      700,
+      40,
+      -88.8,
+      -164.27
+    ],
+    [
+      740,
+      40,
+      -96.1,
+      -174.01
+    ],
+    [
+      780,
+      40,
+      -99.17,
+      -176.27
+    ],
+    [
+      820,
+      40,
+      -113.47,
+      -176.98
+    ],
+    [
+      860,
+      40,
+      -110.69,
+      -175.79
+    ],
+    [
+      900,
+      40,
+      -112.34,
+      -172.67
+    ],
+    [
+      940,
+      40,
+      -109.39,
+      -171.3
+    ],
+    [
+      980,
+      40,
+      -155.03,
+      -160.0
+    ],
+    [
+      1020,
+      40,
+      -156.23,
+      -164.45
+    ],
+    [
+      1060,
+      40,
+      -124.65,
+      -151.73
+    ],
+    [
+      1100,
+      40,
+      -129.75,
+      -150.08
+    ],
+    [
+      1140,
+      20,
+      176.23,
+      -69.56
+    ],
+    [
+      1160,
+      20,
+      34.58,
+      53.17
+    ],
+    [
+      1180,
+      10,
+      60.43,
+      43.0
+    ],
+    [
+      1190,
+      30,
+      58.36,
+      46.24
+    ],
+    [
+      1220,
+      30,
+      56.63,
+      63.83
+    ],
+    [
+      1250,
+      30,
+      58.7,
+      60.86
+    ],
+    [
+      1280,
+      30,
+      60.37,
+      57.83
+    ],
+    [
+      1310,
+      30,
+      57.43,
+      57.66
+    ],
+    [
+      1340,
+      30,
+      59.29,
+      55.36
+    ],
+    [
+      1370,
+      50,
+      -155.16,
+      108.77
+    ],
+    [
+      1420,
+      20,
+      -125.67,
+      -177.97
+    ],
+    [
+      1440,
+      20,
+      42.46,
+      75.24
+    ]
+  ],
+  "props": {
+    "bikerack": 5,
+    "busstop": 4,
+    "bench": 15,
+    "bin": 3,
+    "picnic": 8,
+    "lamp": 6,
+    "bluephone": 3,
+    "artwork": 1
+  },
+  "lights": [
+    [
+      -155.47,
+      -162.42,
+      8.15
+    ],
+    [
+      -111.62,
+      -170.57,
+      8.21
+    ],
+    [
+      -73.62,
+      -165.77,
+      8.14
+    ],
+    [
+      -49.13,
+      -172.11,
+      7.69
+    ],
+    [
+      -127.28,
+      -151.26,
+      8.17
+    ],
+    [
+      -92.39,
+      -161.19,
+      8.18
+    ]
+  ]
+}

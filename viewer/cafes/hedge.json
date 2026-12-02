@@ -1,0 +1,1237 @@
+{
+  "center": {
+    "lat": 37.761292,
+    "lon": -122.4161951
+  },
+  "radius": 80.0,
+  "srs": "EPSG:32610",
+  "extent": [
+    -110.0,
+    -110.0,
+    110.0,
+    110.0
+  ],
+  "elevation_origin_m": 9.46,
+  "terrain": {
+    "min": -3.69,
+    "max": 4.16
+  },
+  "sources": [
+    "OpenStreetMap",
+    "USGS 3DEP CA_SanFrancisco_1_B23",
+    "USDA NAIP 2024-05-20"
+  ],
+  "buildings": {
+    "osm_way_224921804": {
+      "name": "Joey the Cat",
+      "address": "3252 19th Street",
+      "footprint_m2": 287.0,
+      "height_m": 10.0,
+      "eave_m": 9.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9b79c",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#7d7468"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#e3dccb"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.7,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#2f3c48",
+          "frame": "#f0ebe0"
+        },
+        "floors": 3,
+        "floor_height_m": 3.1933333714803056,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#8b9188",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Mission District three-story corner building with ground-floor bar (Joey the Cat) and apartments above, in cream stucco."
+      },
+      "target": false,
+      "lat": 37.760624,
+      "lon": -122.41611
+    },
+    "osm_way_224921805": {
+      "name": null,
+      "address": "3254 19th Street",
+      "footprint_m2": 215.9,
+      "height_m": 9.1,
+      "eave_m": 9.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d3a86a",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#6f675c"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#efe6d2"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.6,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#2f3a45",
+          "frame": "#f2ede2"
+        },
+        "floors": 3,
+        "floor_height_m": 4.501499828338623,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b99645",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Narrow three-story mixed-use stucco building with storefront below and flats above."
+      },
+      "target": false,
+      "lat": 37.760613,
+      "lon": -122.416216
+    },
+    "osm_way_242976704": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 4349.1,
+      "height_m": 13.2,
+      "eave_m": 13.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d6d2c4",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#8b8a84"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#b8b5aa"
+        },
+        "windows": {
+          "type": "ribbon",
+          "width_m": 2.5,
+          "height_m": 1.5,
+          "spacing_m": 3.5,
+          "sill_m": 1.2,
+          "color": "#3a4650",
+          "frame": "#8a8d8f"
+        },
+        "floors": 3,
+        "floor_height_m": 4.362333314259847,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#a9a99f",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Very large low-rise industrial/institutional block with plain concrete walls and a flat roof."
+      },
+      "target": false,
+      "lat": 37.760841,
+      "lon": -122.415532
+    },
+    "osm_way_261113153": {
+      "name": null,
+      "address": "3260 19th Street",
+      "footprint_m2": 505.3,
+      "height_m": 10.0,
+      "eave_m": 9.5,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#bfae8e",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#756c5f"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#e6dcc6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.7,
+          "spacing_m": 3.1,
+          "sill_m": 0.9,
+          "color": "#2e3944",
+          "frame": "#eee8da"
+        },
+        "floors": 3,
+        "floor_height_m": 4.7399998283386235,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#aa9254",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Three-story Mission stucco flats with ground-floor commercial frontage."
+      },
+      "target": false,
+      "lat": 37.760609,
+      "lon": -122.416372
+    },
+    "osm_way_261113155": {
+      "name": null,
+      "address": "741 South Van Ness Avenue",
+      "footprint_m2": 708.2,
+      "height_m": 14.6,
+      "eave_m": 12.5,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9d4c4",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#8a857a"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#f0ece0"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.7,
+          "spacing_m": 3.3,
+          "sill_m": 0.9,
+          "color": "#2d3843",
+          "frame": "#f5f2ea"
+        },
+        "floors": 4,
+        "floor_height_m": 4.162333460489909,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b9b7ab",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Four-story pale stucco apartment or commercial building along South Van Ness with a parapet."
+      },
+      "target": false,
+      "lat": 37.761295,
+      "lon": -122.416758
+    },
+    "osm_way_261113156": {
+      "name": "St. Charles Borromeo",
+      "address": "701 South Van Ness Avenue",
+      "footprint_m2": 892.6,
+      "height_m": 17.1,
+      "eave_m": 13.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8c9a6",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 1.5,
+          "color": "#8a7f6c"
+        },
+        "cornice": {
+          "height_m": 0.8,
+          "color": "#f1e8d0"
+        },
+        "windows": {
+          "type": "arched",
+          "width_m": 1.3,
+          "height_m": 2.8,
+          "spacing_m": 4.2,
+          "sill_m": 1.5,
+          "color": "#3b4a63",
+          "frame": "#f1e8d0"
+        },
+        "floors": 3,
+        "floor_height_m": 4.324666590372722,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#8f8a7a",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "St. Charles Borromeo church: cream stucco Catholic church with tall arched windows and a raised nave."
+      },
+      "target": false,
+      "lat": 37.761785,
+      "lon": -122.416826
+    },
+    "osm_way_261113157": {
+      "name": "Laborers International Union",
+      "address": "3251;3271 18th Street",
+      "footprint_m2": 1052.9,
+      "height_m": 8.9,
+      "eave_m": 7.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#b9805f",
+          "material": "brick"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#6d6560"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#d9cdb8"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.6,
+          "spacing_m": 3.5,
+          "sill_m": 1.0,
+          "color": "#2b3641",
+          "frame": "#e7e0d0"
+        },
+        "floors": 2,
+        "floor_height_m": 3.920999885559082,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#8b8a84",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Two-story union hall with a civic brick facade and regularly spaced windows."
+      },
+      "target": false,
+      "lat": 37.761811,
+      "lon": -122.416409
+    },
+    "osm_way_261113158": {
+      "name": null,
+      "address": "713 South Van Ness Avenue",
+      "footprint_m2": 347.1,
+      "height_m": 12.8,
+      "eave_m": 9.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d5cfbd",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 1.0,
+          "color": "#857f73"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#efe9da"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.6,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#2e3a45",
+          "frame": "#f4f0e6"
+        },
+        "floors": 3,
+        "floor_height_m": 3.2720001271565757,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b7b5a9",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Three-story pale stucco building with a stepped parapet at the street front."
+      },
+      "target": false,
+      "lat": 37.761588,
+      "lon": -122.416799
+    },
+    "osm_way_261113159": {
+      "name": null,
+      "address": "765;767;769 South Van Ness Avenue",
+      "footprint_m2": 184.3,
+      "height_m": 14.7,
+      "eave_m": 10.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#a9b7a0",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#6a645a"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#ece6d6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.0,
+          "height_m": 1.6,
+          "spacing_m": 2.9,
+          "sill_m": 0.9,
+          "color": "#2d3640",
+          "frame": "#f3efe4"
+        },
+        "floors": 3,
+        "floor_height_m": 3.3783334223429358,
+        "roof": {
+          "shape": "gable",
+          "color": "#70726d",
+          "pitch_deg": 43.84681801200614,
+          "overhang_m": 0.8
+        },
+        "note": "Narrow Victorian-style three-story wood-clad flats with a gabled roof."
+      },
+      "target": false,
+      "lat": 37.760932,
+      "lon": -122.41682
+    },
+    "osm_way_261113160": {
+      "name": null,
+      "address": "731;733 South Van Ness Avenue",
+      "footprint_m2": 269.0,
+      "height_m": 9.3,
+      "eave_m": 3.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c8bba0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#766d60"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#e8e0cc"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.4,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#2f3a44",
+          "frame": "#efe9dc"
+        },
+        "floors": 1,
+        "floor_height_m": 3.7710004196166995,
+        "roof": {
+          "shape": "gable",
+          "color": "#7f807a",
+          "pitch_deg": 21.83034904057147,
+          "overhang_m": 0.8
+        },
+        "note": "Small one-story gabled commercial or workshop building with stucco walls."
+      },
+      "target": false,
+      "lat": 37.761448,
+      "lon": -122.416813
+    },
+    "osm_way_261113163": {
+      "name": null,
+      "address": "Shotwell Street",
+      "footprint_m2": 3053.7,
+      "height_m": 12.5,
+      "eave_m": 12.4,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#cfcbbd",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 1.2,
+          "color": "#85837b"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#b5b2a7"
+        },
+        "windows": {
+          "type": "ribbon",
+          "width_m": 3.0,
+          "height_m": 1.5,
+          "spacing_m": 4.0,
+          "sill_m": 1.2,
+          "color": "#38444e",
+          "frame": "#8c8f90"
+        },
+        "floors": 3,
+        "floor_height_m": 4.1306665267944345,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b5b4a8",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Very large flat-roofed industrial or institutional block with plain concrete walls and banded windows."
+      },
+      "target": true,
+      "lat": 37.761126,
+      "lon": -122.416314
+    },
+    "osm_way_261113167": {
+      "name": null,
+      "address": "755;759 South Van Ness Avenue",
+      "footprint_m2": 693.2,
+      "height_m": 9.6,
+      "eave_m": 7.2,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9b794",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.8,
+          "color": "#756d60"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#ebe3cf"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.5,
+          "spacing_m": 3.1,
+          "sill_m": 0.9,
+          "color": "#2e3944",
+          "frame": "#f1ecdf"
+        },
+        "floors": 2,
+        "floor_height_m": 3.58749979019165,
+        "roof": {
+          "shape": "hip",
+          "color": "#968d7e",
+          "pitch_deg": 18.428163224458153,
+          "overhang_m": 0.8
+        },
+        "note": "Two-story stucco building with a hipped roof, residential in character."
+      },
+      "target": false,
+      "lat": 37.761055,
+      "lon": -122.416765
+    },
+    "osm_way_1424943197": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 1270.7,
+      "height_m": 24.2,
+      "eave_m": 23.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c8c4b8",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 2.5,
+          "color": "#8c8a84"
+        },
+        "cornice": {
+          "height_m": 0.8,
+          "color": "#a6a398"
+        },
+        "windows": {
+          "type": "ribbon",
+          "width_m": 3.0,
+          "height_m": 1.7,
+          "spacing_m": 3.6,
+          "sill_m": 1.0,
+          "color": "#34424e",
+          "frame": "#7f8386"
+        },
+        "floors": 7,
+        "floor_height_m": 4.721999908447266,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#9a9a92",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Tall mid-rise modern apartment/office block with a concrete frame and horizontal window bands."
+      },
+      "target": false,
+      "lat": 37.760659,
+      "lon": -122.416755
+    }
+  },
+  "tree_index": [
+    [
+      0,
+      412,
+      -98.5,
+      -110.0
+    ],
+    [
+      412,
+      332,
+      33.5,
+      -110.0
+    ],
+    [
+      744,
+      252,
+      30.0,
+      -109.0
+    ],
+    [
+      996,
+      412,
+      109.5,
+      -108.0
+    ],
+    [
+      1408,
+      252,
+      -108.5,
+      -99.5
+    ],
+    [
+      1660,
+      412,
+      54.5,
+      -99.5
+    ],
+    [
+      2072,
+      412,
+      34.0,
+      -98.5
+    ],
+    [
+      2484,
+      252,
+      -98.0,
+      -98.0
+    ],
+    [
+      2736,
+      412,
+      -88.0,
+      -97.0
+    ],
+    [
+      3148,
+      252,
+      38.0,
+      -87.5
+    ],
+    [
+      3400,
+      332,
+      -87.0,
+      -87.0
+    ],
+    [
+      3732,
+      332,
+      46.5,
+      -87.0
+    ],
+    [
+      4064,
+      332,
+      50.5,
+      -87.0
+    ],
+    [
+      4396,
+      412,
+      68.5,
+      -86.0
+    ],
+    [
+      4808,
+      412,
+      61.5,
+      -85.0
+    ],
+    [
+      5220,
+      252,
+      -66.5,
+      -72.0
+    ],
+    [
+      5472,
+      252,
+      -88.5,
+      -64.0
+    ],
+    [
+      5724,
+      332,
+      -28.5,
+      -62.5
+    ],
+    [
+      6056,
+      412,
+      107.0,
+      -58.0
+    ],
+    [
+      6468,
+      252,
+      -35.0,
+      -53.5
+    ],
+    [
+      6720,
+      412,
+      -31.5,
+      -53.0
+    ],
+    [
+      7132,
+      332,
+      107.5,
+      -50.0
+    ],
+    [
+      7464,
+      252,
+      -43.0,
+      -49.0
+    ],
+    [
+      7716,
+      252,
+      -39.5,
+      -48.0
+    ],
+    [
+      7968,
+      412,
+      -36.5,
+      -47.5
+    ],
+    [
+      8380,
+      412,
+      -108.5,
+      -43.0
+    ],
+    [
+      8792,
+      332,
+      23.0,
+      -40.5
+    ],
+    [
+      9124,
+      332,
+      105.0,
+      -40.5
+    ],
+    [
+      9456,
+      332,
+      22.5,
+      -34.5
+    ],
+    [
+      9788,
+      412,
+      -92.0,
+      -32.0
+    ],
+    [
+      10200,
+      252,
+      103.5,
+      -31.5
+    ],
+    [
+      10452,
+      332,
+      -96.0,
+      -26.0
+    ],
+    [
+      10784,
+      412,
+      22.0,
+      -21.0
+    ],
+    [
+      11196,
+      252,
+      -88.0,
+      -18.0
+    ],
+    [
+      11448,
+      252,
+      21.0,
+      -17.5
+    ],
+    [
+      11700,
+      252,
+      -94.0,
+      -14.5
+    ],
+    [
+      11952,
+      224,
+      -90.0,
+      -12.0
+    ],
+    [
+      12176,
+      332,
+      -97.0,
+      -9.0
+    ],
+    [
+      12508,
+      252,
+      -101.0,
+      -2.0
+    ],
+    [
+      12760,
+      252,
+      -92.5,
+      1.0
+    ],
+    [
+      13012,
+      252,
+      -98.5,
+      6.0
+    ],
+    [
+      13264,
+      332,
+      102.5,
+      6.5
+    ],
+    [
+      13596,
+      332,
+      -68.0,
+      11.0
+    ],
+    [
+      13928,
+      332,
+      18.5,
+      20.5
+    ],
+    [
+      14260,
+      252,
+      -92.5,
+      22.5
+    ],
+    [
+      14512,
+      332,
+      -96.0,
+      25.5
+    ],
+    [
+      14844,
+      252,
+      -93.5,
+      26.0
+    ],
+    [
+      15096,
+      412,
+      6.5,
+      26.5
+    ],
+    [
+      15508,
+      412,
+      -34.0,
+      30.5
+    ],
+    [
+      15920,
+      252,
+      100.5,
+      32.0
+    ],
+    [
+      16172,
+      332,
+      -34.0,
+      34.5
+    ],
+    [
+      16504,
+      224,
+      -99.5,
+      36.5
+    ],
+    [
+      16728,
+      252,
+      110.0,
+      42.5
+    ],
+    [
+      16980,
+      252,
+      16.5,
+      46.0
+    ],
+    [
+      17232,
+      332,
+      110.0,
+      46.5
+    ],
+    [
+      17564,
+      332,
+      97.0,
+      48.0
+    ],
+    [
+      17896,
+      332,
+      16.0,
+      52.0
+    ],
+    [
+      18228,
+      332,
+      5.5,
+      52.5
+    ],
+    [
+      18560,
+      412,
+      99.5,
+      53.0
+    ],
+    [
+      18972,
+      252,
+      15.0,
+      57.0
+    ],
+    [
+      19224,
+      252,
+      4.0,
+      64.5
+    ],
+    [
+      19476,
+      236,
+      95.5,
+      67.5
+    ],
+    [
+      19712,
+      332,
+      5.0,
+      68.0
+    ],
+    [
+      20044,
+      412,
+      96.0,
+      71.5
+    ],
+    [
+      20456,
+      412,
+      -30.0,
+      72.0
+    ],
+    [
+      20868,
+      252,
+      -23.0,
+      73.5
+    ],
+    [
+      21120,
+      252,
+      -9.0,
+      74.5
+    ],
+    [
+      21372,
+      332,
+      -5.5,
+      74.5
+    ],
+    [
+      21704,
+      332,
+      96.5,
+      76.0
+    ],
+    [
+      22036,
+      332,
+      18.5,
+      77.0
+    ],
+    [
+      22368,
+      412,
+      24.0,
+      77.0
+    ],
+    [
+      22780,
+      252,
+      31.5,
+      78.5
+    ],
+    [
+      23032,
+      252,
+      39.0,
+      79.0
+    ],
+    [
+      23284,
+      412,
+      43.5,
+      80.0
+    ],
+    [
+      23696,
+      252,
+      50.5,
+      80.0
+    ],
+    [
+      23948,
+      412,
+      61.0,
+      81.0
+    ],
+    [
+      24360,
+      412,
+      67.0,
+      82.0
+    ],
+    [
+      24772,
+      252,
+      71.0,
+      82.0
+    ],
+    [
+      25024,
+      236,
+      75.5,
+      82.5
+    ],
+    [
+      25260,
+      252,
+      -46.0,
+      85.0
+    ],
+    [
+      25512,
+      412,
+      -32.0,
+      86.5
+    ],
+    [
+      25924,
+      332,
+      35.0,
+      87.0
+    ],
+    [
+      26256,
+      412,
+      -23.5,
+      87.5
+    ],
+    [
+      26668,
+      412,
+      -13.5,
+      88.0
+    ],
+    [
+      27080,
+      252,
+      -6.5,
+      89.0
+    ],
+    [
+      27332,
+      412,
+      -35.0,
+      90.5
+    ],
+    [
+      27744,
+      412,
+      27.5,
+      91.5
+    ],
+    [
+      28156,
+      332,
+      33.5,
+      91.5
+    ],
+    [
+      28488,
+      412,
+      24.5,
+      94.0
+    ],
+    [
+      28900,
+      412,
+      78.0,
+      95.5
+    ],
+    [
+      29312,
+      412,
+      13.0,
+      98.5
+    ],
+    [
+      29724,
+      332,
+      -34.5,
+      99.0
+    ],
+    [
+      30056,
+      252,
+      82.5,
+      99.0
+    ],
+    [
+      30308,
+      412,
+      85.5,
+      99.0
+    ],
+    [
+      30720,
+      412,
+      -100.0,
+      103.0
+    ],
+    [
+      31132,
+      332,
+      12.0,
+      103.5
+    ],
+    [
+      31464,
+      332,
+      110.0,
+      108.5
+    ],
+    [
+      31796,
+      412,
+      -100.0,
+      109.0
+    ],
+    [
+      32208,
+      332,
+      -1.5,
+      110.0
+    ],
+    [
+      32540,
+      252,
+      12.0,
+      110.0
+    ]
+  ],
+  "trees": {
+    "broadleaf": 96,
+    "conifer": 0,
+    "palm": 4
+  },
+  "prop_index": [
+    [
+      0,
+      20,
+      94.5,
+      67.76
+    ],
+    [
+      20,
+      10,
+      -66.23,
+      70.18
+    ],
+    [
+      30,
+      30,
+      4.38,
+      41.41
+    ],
+    [
+      60,
+      50,
+      88.38,
+      94.72
+    ],
+    [
+      110,
+      50,
+      96.03,
+      107.79
+    ]
+  ],
+  "props": {
+    "busstop": 1,
+    "bin": 1,
+    "lamp": 1,
+    "bikerack": 2
+  },
+  "lights": [
+    [
+      4.38,
+      41.41,
+      3.04
+    ]
+  ]
+}

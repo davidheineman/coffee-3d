@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gates in a cup</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; font-family: system-ui, sans-serif; }
+    body { background: radial-gradient(ellipse at 50% 35%, #fbf3e6 0%, #efdcc4 55%, #d9bf9f 100%); }
+    #label {
+      position: absolute; bottom: 28px; width: 100%; text-align: center; color: #6b4a33;
+      letter-spacing: 0.35em; font-size: 12px; text-transform: uppercase; pointer-events: none;
+    }
+    #label b { display: block; font-size: 18px; letter-spacing: 0.25em; color: #4a2f1e; margin-bottom: 4px; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="label"></div>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { buildCup, createStage, loadScene } from './cup.js';
+
+    const params = new URLSearchParams(location.search);
+    const { renderer, scene } = createStage();
+
+    const camera = new THREE.PerspectiveCamera(32, innerWidth / innerHeight, 0.1, 100);
+    camera.position.set(3.7, 4.3, 4.4);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.target.set(0, 1.35, 0);
+    controls.enableDamping = true;
+    controls.enablePan = false;
+    controls.minDistance = 3;
+    controls.maxDistance = 14;
+    controls.maxPolarAngle = Math.PI / 2 - 0.05;
+
+    const table = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: 0.18 }));
+    table.rotation.x = -Math.PI / 2;
+    table.receiveShadow = true;
+    scene.add(table);
+
+    const data = await loadScene(params.get('scene') ?? 'gates');
+    const id = params.get('building') ?? Object.keys(data.meta.buildings).find((k) => data.meta.buildings[k].target);
+    const cup = buildCup(data, id, { radius: parseFloat(params.get('radius') ?? '70') });
+    scene.add(cup.root);
+
+    const { info } = cup;
+    document.getElementById('label').innerHTML =
+      `<b>${info.name ?? ''}</b>${info.address ? `${info.address} · ` : ''}${Math.round(info.height_m ?? 0)} m tall, served hot`;
+
+    const clock = new THREE.Clock();
+    renderer.setAnimationLoop(() => {
+      cup.update(clock.getElapsedTime());
+      controls.update();
+      renderer.render(scene, camera);
+    });
+    addEventListener('resize', () => {
+      camera.aspect = innerWidth / innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(innerWidth, innerHeight);
+    });
+  </script>
+</body>
+</html>

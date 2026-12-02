@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Campus coffee table</title>
+  <link rel="stylesheet" href="table.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="card">
+    <button class="close" title="Close">×</button>
+    <h2 id="card-name"></h2>
+    <div id="card-address" class="muted"></div>
+    <div class="row"><a id="card-maps" target="_blank" rel="noopener">Open in Google Maps</a></div>
+  </div>
+  <script type="module">
+    import { loadScene } from './cup.js';
+    import { setupTable } from './table.js';
+
+    const params = new URLSearchParams(location.search);
+    const data = await loadScene(params.get('scene') ?? 'gates');
+    const buildings = data.meta.buildings;
+    const byName = (n) => Object.keys(buildings).find((k) => buildings[k].name === n);
+    let ids = params.get('buildings')?.split(',').filter((k) => buildings[k]);
+    if (!ids?.length) {
+      ids = ['Gates Computer Science', 'Packard', 'James H. Clark Center', 'Sequoia Hall', 'Paul G. Allen']
+        .map(byName).filter(Boolean);
+      for (const k of Object.keys(buildings).sort((a, b) => buildings[b].footprint_m2 - buildings[a].footprint_m2)) {
+        if (ids.length >= 5) break;
+        if (!ids.includes(k) && buildings[k].name) ids.push(k);
+      }
+    }
+    setupTable(ids.map((id) => ({ data, id })));
+  </script>
+</body>
+</html>

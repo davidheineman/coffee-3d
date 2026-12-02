@@ -1,0 +1,10 @@
+numpy
+requests
+shapely>=2.1
+pyproj
+trimesh
+mapbox-earcut
+laspy[lazrs]
+scipy
+rasterio
+pillow

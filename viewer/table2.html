@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Bay Area coffee table</title>
+  <link rel="stylesheet" href="table.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="loading">Brewing…</div>
+  <div id="card">
+    <button class="close" title="Close">×</button>
+    <h2 id="card-name"></h2>
+    <div id="card-address" class="muted"></div>
+    <div class="row"><a id="card-maps" target="_blank" rel="noopener">Open in Google Maps</a></div>
+  </div>
+  <script type="module">
+    import { loadScene } from './cup.js';
+    import { setupTable } from './table.js';
+    import { THEMES, seeded } from './themes.js';
+
+    const CAFES = [
+      { scene: 'the-yard', theme: 'redwoods', name: 'The Yard Coffee', address: '1018 Main St, Redwood City' },
+      { scene: 'cafe-society', theme: 'coast', name: 'Cafe Society', address: '522 Main St, Half Moon Bay' },
+      { scene: 'goodthing', theme: 'paloalto', name: 'Goodthing Coffee', address: '532 Ramona St, Palo Alto' },
+      { scene: 'bici', theme: 'sandhill', name: 'Bici Coffee', address: '2825 Sand Hill Rd, Menlo Park' },
+      { scene: 'village-hub', theme: 'woodside', name: 'The Village Hub', address: '3154 Woodside Rd, Woodside' },
+      { scene: 'red-berry', theme: 'orchard', name: 'Red Berry Coffee Bar', address: '145 Main St, Los Altos' },
+      { scene: 'hedge', theme: 'mission', name: 'Hedge Coffee', address: '434 Shotwell St, San Francisco' },
+      { scene: 'andytown', theme: 'menlo', name: 'Andytown Coffee Roasters', address: '1302 El Camino Real, Menlo Park' },
+    ];
+
+    // Load every café's scene; skip any that haven't been built.
+    const loaded = await Promise.all(CAFES.map((c) => loadScene(`cafes/${c.scene}`).catch(() => null)));
+    const entries = CAFES.map((c, i) => loaded[i] && {
+      data: loaded[i],
+      id: Object.keys(loaded[i].meta.buildings).find((k) => loaded[i].meta.buildings[k].target),
+      name: c.name,
+      address: c.address,
+      maps: `${c.name}, ${c.address}`,
+      theme: { ...THEMES[c.theme], rand: seeded(i + 7) },
+      radius: 55,
+    }).filter(Boolean);
+    document.getElementById('loading').remove();
+    setupTable(entries);
+  </script>
+</body>
+</html>

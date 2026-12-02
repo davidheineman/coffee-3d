@@ -1,0 +1,28 @@
+html, body { margin: 0; height: 100%; overflow: hidden; font-family: system-ui, sans-serif; }
+body { background: radial-gradient(ellipse at 50% 30%, #fbf3e6 0%, #efdcc4 55%, #cfb291 100%); }
+.tag {
+  padding: 3px 10px; border-radius: 999px; background: rgba(255, 250, 242, 0.85); color: #5a3b26;
+  font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(60, 30, 10, 0.15); pointer-events: none; transition: transform 0.2s, background 0.2s;
+}
+.tag.hot { background: #fffaf2; transform: scale(1.08); }
+#card {
+  position: absolute; top: 18px; right: 18px; width: 240px; padding: 16px 18px; border-radius: 14px;
+  background: rgba(255, 250, 242, 0.95); box-shadow: 0 6px 24px rgba(60, 30, 10, 0.2); color: #4a2f1e;
+  font-size: 13px; line-height: 1.5; transform: translateY(-8px); opacity: 0; pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+#card.open { opacity: 1; transform: none; pointer-events: auto; }
+#card h2 { margin: 0 0 2px; font-size: 17px; }
+#card .muted { color: #8a6a52; }
+#card .row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+#card a, #card button {
+  font: inherit; font-size: 12px; padding: 4px 10px; border-radius: 999px; border: 1px solid #c9a888;
+  background: white; color: #5a3b26; text-decoration: none; cursor: pointer;
+}
+#card a:hover { background: #f3e5d3; }
+#card .close { position: absolute; top: 8px; right: 10px; border: none; background: none; font-size: 16px; padding: 2px 6px; }
+#loading {
+  position: absolute; inset: 0; display: grid; place-items: center; color: #7a5a42; font-size: 12px;
+  letter-spacing: 0.2em; text-transform: uppercase; pointer-events: none;
+}

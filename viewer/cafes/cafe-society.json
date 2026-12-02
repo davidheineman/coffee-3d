@@ -1,0 +1,2016 @@
+{
+  "center": {
+    "lat": 37.4632329,
+    "lon": -122.4294914
+  },
+  "radius": 80.0,
+  "srs": "EPSG:32610",
+  "extent": [
+    -110.0,
+    -110.0,
+    110.0,
+    110.0
+  ],
+  "elevation_origin_m": 22.84,
+  "terrain": {
+    "min": -1.98,
+    "max": 1.49
+  },
+  "sources": [
+    "OpenStreetMap",
+    "USGS 3DEP CA_CaliforniaGaps_3_B23",
+    "USDA NAIP 2024-05-29"
+  ],
+  "buildings": {
+    "osm_way_349684889": {
+      "name": "City Hall",
+      "address": "501 Main Street",
+      "footprint_m2": 275.4,
+      "height_m": 7.0,
+      "eave_m": 7.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e8e2d0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#9a9488"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#f4f0e6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.6,
+          "spacing_m": 3.2,
+          "sill_m": 1.0,
+          "color": "#46606e",
+          "frame": "#f4f0e6"
+        },
+        "floors": 2,
+        "floor_height_m": 3.4985004196166987,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b5b4ac",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Small two-storey civic building in cream stucco with a flat parapet and white trim."
+      },
+      "target": false,
+      "lat": 37.463446,
+      "lon": -122.429065
+    },
+    "osm_way_349684890": {
+      "name": "Cunha's Country Grocery",
+      "address": "448 Main Street",
+      "footprint_m2": 685.5,
+      "height_m": 9.1,
+      "eave_m": 9.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e3d7b0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.9,
+          "color": "#7d7a70"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#f1ece0"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 1.5,
+          "spacing_m": 4.0,
+          "sill_m": 1.1,
+          "color": "#3f5560",
+          "frame": "#3e6b52"
+        },
+        "floors": 2,
+        "floor_height_m": 4.537999618530273,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cacec9",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Large country grocery with cream stucco walls, green trim and a big flat-roofed store block."
+      },
+      "target": false,
+      "lat": 37.463866,
+      "lon": -122.429531
+    },
+    "osm_way_377085098": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 236.7,
+      "height_m": 5.0,
+      "eave_m": 5.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8d2c4",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#8a867c"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#ece8de"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.4,
+          "spacing_m": 4.0,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#ece8de"
+        },
+        "floors": 1,
+        "floor_height_m": 4.966000152587892,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cecfc8",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Low one-storey commercial building with plain pale stucco walls."
+      },
+      "target": false,
+      "lat": 37.463177,
+      "lon": -122.429092
+    },
+    "osm_way_377085099": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 614.8,
+      "height_m": 9.5,
+      "eave_m": 7.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9d4c8",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.7,
+          "color": "#85817a"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#efebe2"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.5,
+          "spacing_m": 3.8,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#efebe2"
+        },
+        "floors": 2,
+        "floor_height_m": 3.560500038146973,
+        "roof": {
+          "shape": "gable",
+          "color": "#cccccc",
+          "pitch_deg": 18.34125391365021,
+          "overhang_m": 0.8
+        },
+        "note": "Wide gabled commercial or warehouse-style building in off-white stucco with a grey roof."
+      },
+      "target": false,
+      "lat": 37.462951,
+      "lon": -122.429962
+    },
+    "osm_way_377085100": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 667.5,
+      "height_m": 8.4,
+      "eave_m": 7.9,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#cfc6b0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.7,
+          "color": "#847e70"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#ece6d6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.6,
+          "spacing_m": 3.5,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#ece6d6"
+        },
+        "floors": 2,
+        "floor_height_m": 3.928499961853028,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c5c1b4",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Two-storey beige stucco block with a flat parapet roof."
+      },
+      "target": false,
+      "lat": 37.463547,
+      "lon": -122.430502
+    },
+    "osm_way_391403277": {
+      "name": "Tokenz",
+      "address": "530 Main Street",
+      "footprint_m2": 256.3,
+      "height_m": 7.3,
+      "eave_m": 3.2,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#8d6e52",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#5e5448"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#e8e0cc"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.5,
+          "height_m": 1.5,
+          "spacing_m": 3.8,
+          "sill_m": 0.9,
+          "color": "#3e5058",
+          "frame": "#e8e0cc"
+        },
+        "floors": 1,
+        "floor_height_m": 3.182999847412109,
+        "roof": {
+          "shape": "gable",
+          "color": "#959492",
+          "pitch_deg": 21.195604199955817,
+          "overhang_m": 0.8
+        },
+        "note": "Small gabled Main Street shop (Tokenz) with brown wood siding and light trim."
+      },
+      "target": false,
+      "lat": 37.463094,
+      "lon": -122.429621
+    },
+    "osm_way_391403300": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 299.1,
+      "height_m": 8.1,
+      "eave_m": 4.4,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e6dfc9",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#8a8478"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#ffffff"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.4,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#46606e",
+          "frame": "#ffffff"
+        },
+        "floors": 1,
+        "floor_height_m": 4.353000152587892,
+        "roof": {
+          "shape": "hip",
+          "color": "#b86e46",
+          "pitch_deg": 25.71044873671326,
+          "overhang_m": 0.8
+        },
+        "note": "Cottage-style hipped building with cream clapboard and a terracotta roof."
+      },
+      "target": false,
+      "lat": 37.463402,
+      "lon": -122.428594
+    },
+    "osm_way_391403315": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 298.4,
+      "height_m": 12.7,
+      "eave_m": 7.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#dcd8cc",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#7f7b72"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#f5f2ea"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.0,
+          "height_m": 1.7,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#3e5058",
+          "frame": "#f5f2ea"
+        },
+        "floors": 2,
+        "floor_height_m": 3.8849996566772464,
+        "roof": {
+          "shape": "gable",
+          "color": "#878e93",
+          "pitch_deg": 32.27010471662754,
+          "overhang_m": 0.8
+        },
+        "note": "Tall narrow gabled two-storey building with pale clapboard siding and a grey roof."
+      },
+      "target": true,
+      "lat": 37.463206,
+      "lon": -122.429572
+    },
+    "osm_way_391403317": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 132.8,
+      "height_m": 5.0,
+      "eave_m": 2.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8d0bc",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#807a6e"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#f2eee2"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.3,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#46606e",
+          "frame": "#f2eee2"
+        },
+        "floors": 1,
+        "floor_height_m": 3.0,
+        "roof": {
+          "shape": "hip",
+          "color": "#a4a6a2",
+          "pitch_deg": 21.03418076828004,
+          "overhang_m": 0.8
+        },
+        "note": "Small hipped cottage with weathered cream siding."
+      },
+      "target": false,
+      "lat": 37.463122,
+      "lon": -122.430037
+    },
+    "osm_way_391403319": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 82.2,
+      "height_m": 8.0,
+      "eave_m": 8.0,
+      "lidar": false,
+      "style": {
+        "walls": {
+          "color": "#cfcac0",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 0.3,
+          "color": "#8a867e"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#e0dcd2"
+        },
+        "windows": {
+          "type": "none",
+          "width_m": 1.0,
+          "height_m": 1.0,
+          "spacing_m": 4.0,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#e0dcd2"
+        },
+        "floors": 1,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#9a9a9f",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Small utilitarian outbuilding with plain concrete walls and no windows."
+      },
+      "target": false,
+      "lat": 37.463418,
+      "lon": -122.428773
+    },
+    "osm_way_391403349": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 117.8,
+      "height_m": 5.2,
+      "eave_m": 3.9,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c9b0",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#7a6e60"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#f4eee0"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.4,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#46606e",
+          "frame": "#f4eee0"
+        },
+        "floors": 1,
+        "floor_height_m": 3.897999084472655,
+        "roof": {
+          "shape": "hip",
+          "color": "#9a6f5d",
+          "pitch_deg": 15.803120066032863,
+          "overhang_m": 0.8
+        },
+        "note": "Small hipped cottage in tan clapboard with a brownish roof."
+      },
+      "target": false,
+      "lat": 37.463428,
+      "lon": -122.428895
+    },
+    "osm_way_391403350": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 158.5,
+      "height_m": 8.5,
+      "eave_m": 6.3,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d6c8b4",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#7d7468"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#f4efe4"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.5,
+          "spacing_m": 3.2,
+          "sill_m": 1.0,
+          "color": "#3e5058",
+          "frame": "#f4efe4"
+        },
+        "floors": 2,
+        "floor_height_m": 3.1645000000000003,
+        "roof": {
+          "shape": "hip",
+          "color": "#a49790",
+          "pitch_deg": 26.26213044941654,
+          "overhang_m": 0.8
+        },
+        "note": "Two-storey hipped house-style building with warm beige siding."
+      },
+      "target": false,
+      "lat": 37.463045,
+      "lon": -122.429135
+    },
+    "osm_way_391403367": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 156.3,
+      "height_m": 10.6,
+      "eave_m": 7.7,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e0d4a8",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#7d766a"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#faf6ea"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.6,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#3e5058",
+          "frame": "#faf6ea"
+        },
+        "floors": 2,
+        "floor_height_m": 3.8309996948242198,
+        "roof": {
+          "shape": "hip",
+          "color": "#a18c5d",
+          "pitch_deg": 31.79160688198468,
+          "overhang_m": 0.8
+        },
+        "note": "Two-storey Victorian-flavoured building in pale yellow clapboard with white trim."
+      },
+      "target": false,
+      "lat": 37.463498,
+      "lon": -122.42971
+    },
+    "osm_way_391403371": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 59.5,
+      "height_m": 3.1,
+      "eave_m": 3.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#cfcabd",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.3,
+          "color": "#8a867c"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#e6e2d6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 0.9,
+          "height_m": 1.0,
+          "spacing_m": 3.5,
+          "sill_m": 1.1,
+          "color": "#44585f",
+          "frame": "#e6e2d6"
+        },
+        "floors": 1,
+        "floor_height_m": 3.0580008392333973,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#aeafa9",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Tiny flat-roofed utility or storage shed in grey stucco."
+      },
+      "target": false,
+      "lat": 37.463357,
+      "lon": -122.429738
+    },
+    "osm_way_391403375": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 75.9,
+      "height_m": 5.5,
+      "eave_m": 3.2,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d8cda8",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#7a7264"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#f6f0e0"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.0,
+          "height_m": 1.3,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#46606e",
+          "frame": "#f6f0e0"
+        },
+        "floors": 1,
+        "floor_height_m": 3.166000686645507,
+        "roof": {
+          "shape": "hip",
+          "color": "#a79357",
+          "pitch_deg": 33.95589419168819,
+          "overhang_m": 0.8
+        },
+        "note": "Little hipped cottage with butter-yellow siding."
+      },
+      "target": false,
+      "lat": 37.463029,
+      "lon": -122.428958
+    },
+    "osm_way_391403384": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 400.2,
+      "height_m": 7.7,
+      "eave_m": 3.3,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9b89a",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#6e6458"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#f0e8d6"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.4,
+          "spacing_m": 3.6,
+          "sill_m": 0.9,
+          "color": "#3e5058",
+          "frame": "#f0e8d6"
+        },
+        "floors": 1,
+        "floor_height_m": 3.347000686645508,
+        "roof": {
+          "shape": "gable",
+          "color": "#9c8462",
+          "pitch_deg": 17.226716892330426,
+          "overhang_m": 0.8
+        },
+        "note": "Long, low gabled building with tan board-and-batten siding and a brownish roof."
+      },
+      "target": false,
+      "lat": 37.462903,
+      "lon": -122.429055
+    },
+    "osm_way_391403403": {
+      "name": "Robert E. Moody, D.M.D.",
+      "address": "538 Main Street",
+      "footprint_m2": 183.1,
+      "height_m": 9.7,
+      "eave_m": 8.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e4dcc8",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#807a6e"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#ffffff"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.6,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#46606e",
+          "frame": "#ffffff"
+        },
+        "floors": 2,
+        "floor_height_m": 3.99199984741211,
+        "roof": {
+          "shape": "hip",
+          "color": "#9e7c60",
+          "pitch_deg": 13.950381944130958,
+          "overhang_m": 0.8
+        },
+        "note": "Two-storey converted house used as a dental office, in cream clapboard with white trim and a hipped roof."
+      },
+      "target": false,
+      "lat": 37.462957,
+      "lon": -122.429619
+    },
+    "osm_way_391403405": {
+      "name": null,
+      "address": "604 Main Street",
+      "footprint_m2": 1184.6,
+      "height_m": 7.5,
+      "eave_m": 4.8,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d4cfc2",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#85807a"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#ece8de"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.4,
+          "spacing_m": 4.5,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#ece8de"
+        },
+        "floors": 1,
+        "floor_height_m": 4.750999237060547,
+        "roof": {
+          "shape": "hip",
+          "color": "#929596",
+          "pitch_deg": 16.935870439596474,
+          "overhang_m": 0.8
+        },
+        "note": "Large low-slung hipped commercial building with pale stucco and a grey roof."
+      },
+      "target": false,
+      "lat": 37.462413,
+      "lon": -122.429788
+    },
+    "osm_way_391403408": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 224.0,
+      "height_m": 7.9,
+      "eave_m": 7.6,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#dedad0",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.7,
+          "color": "#85817a"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#f4f1ea"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.6,
+          "spacing_m": 3.4,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#f4f1ea"
+        },
+        "floors": 2,
+        "floor_height_m": 3.797999885559083,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#cbcec9",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Two-storey flat-roofed commercial building with off-white stucco."
+      },
+      "target": false,
+      "lat": 37.463348,
+      "lon": -122.429526
+    },
+    "osm_way_391403414": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 174.7,
+      "height_m": 6.3,
+      "eave_m": 3.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d6cbbd",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#7a7266"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#f2ece0"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.3,
+          "spacing_m": 3.0,
+          "sill_m": 0.9,
+          "color": "#46606e",
+          "frame": "#f2ece0"
+        },
+        "floors": 1,
+        "floor_height_m": 3.054000000000002,
+        "roof": {
+          "shape": "hip",
+          "color": "#a99a8f",
+          "pitch_deg": 18.06007639911927,
+          "overhang_m": 0.8
+        },
+        "note": "Small hipped cottage in soft beige clapboard."
+      },
+      "target": false,
+      "lat": 37.462854,
+      "lon": -122.42867
+    },
+    "osm_way_391403418": {
+      "name": "Giorghetti Building",
+      "address": "542 Main Street",
+      "footprint_m2": 325.4,
+      "height_m": 7.7,
+      "eave_m": 6.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9c9a0",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.7,
+          "color": "#7a6e5e"
+        },
+        "cornice": {
+          "height_m": 0.6,
+          "color": "#faf4e4"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.7,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#3e5058",
+          "frame": "#faf4e4"
+        },
+        "floors": 2,
+        "floor_height_m": 3.0129996948242184,
+        "roof": {
+          "shape": "hip",
+          "color": "#cc7032",
+          "pitch_deg": 11.710601656174926,
+          "overhang_m": 0.8
+        },
+        "note": "Historic Giorghetti Building, a two-storey early-1900s Main Street structure with tan wood siding, white trim and an orange-tile hipped roof."
+      },
+      "target": false,
+      "lat": 37.462805,
+      "lon": -122.429623
+    },
+    "osm_way_391403424": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 317.2,
+      "height_m": 4.0,
+      "eave_m": 4.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#c9bfa8",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#7f786a"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#e8e2d2"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.4,
+          "height_m": 1.4,
+          "spacing_m": 3.8,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#e8e2d2"
+        },
+        "floors": 1,
+        "floor_height_m": 3.9869994659423824,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#b3ab9e",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "One-storey flat-roofed shop in sandy stucco."
+      },
+      "target": false,
+      "lat": 37.463444,
+      "lon": -122.429973
+    },
+    "osm_way_391405053": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 457.2,
+      "height_m": 6.6,
+      "eave_m": 5.1,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#dad6cc",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.7,
+          "color": "#85817a"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#f2efe8"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.3,
+          "height_m": 1.5,
+          "spacing_m": 3.8,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#f2efe8"
+        },
+        "floors": 2,
+        "floor_height_m": 5.080000152587893,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c8c5bf",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Wide flat-roofed commercial building with light grey-white stucco and a parapet."
+      },
+      "target": false,
+      "lat": 37.463933,
+      "lon": -122.429787
+    },
+    "osm_way_391405063": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 84.1,
+      "height_m": 6.9,
+      "eave_m": 6.9,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d2cfc8",
+          "material": "concrete"
+        },
+        "base": {
+          "height_m": 0.5,
+          "color": "#8a8780"
+        },
+        "cornice": {
+          "height_m": 0.4,
+          "color": "#e6e3dc"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.5,
+          "spacing_m": 3.4,
+          "sill_m": 1.0,
+          "color": "#44585f",
+          "frame": "#e6e3dc"
+        },
+        "floors": 2,
+        "floor_height_m": 3.4329998855590826,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#ceccc7",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Small building under construction with raw pale concrete and stucco walls."
+      },
+      "target": false,
+      "lat": 37.463777,
+      "lon": -122.428981
+    },
+    "osm_way_391405144": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 104.1,
+      "height_m": 10.2,
+      "eave_m": 10.0,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#cdc8bc",
+          "material": "stucco"
+        },
+        "base": {
+          "height_m": 0.7,
+          "color": "#7f7b72"
+        },
+        "cornice": {
+          "height_m": 0.5,
+          "color": "#e8e4da"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.2,
+          "height_m": 1.5,
+          "spacing_m": 3.2,
+          "sill_m": 1.0,
+          "color": "#3e5058",
+          "frame": "#e8e4da"
+        },
+        "floors": 3,
+        "floor_height_m": 3.334000127156576,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#c0c5c1",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Tall narrow three-storey flat-roofed building in grey-beige stucco."
+      },
+      "target": false,
+      "lat": 37.463756,
+      "lon": -122.428799
+    },
+    "osm_way_392386722": {
+      "name": null,
+      "address": "508 Main Street",
+      "footprint_m2": 162.3,
+      "height_m": 8.2,
+      "eave_m": 4.2,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#e2dccb",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.6,
+          "color": "#7f786c"
+        },
+        "cornice": {
+          "height_m": 0.7,
+          "color": "#faf6ea"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.6,
+          "spacing_m": 3.0,
+          "sill_m": 1.0,
+          "color": "#46606e",
+          "frame": "#faf6ea"
+        },
+        "floors": 2,
+        "floor_height_m": 4.224999923706054,
+        "roof": {
+          "shape": "flat_parapet",
+          "color": "#bcb9b1",
+          "pitch_deg": 26,
+          "overhang_m": 0.0
+        },
+        "note": "Narrow false-front Main Street storefront with cream clapboard and a tall flat parapet."
+      },
+      "target": false,
+      "lat": 37.463429,
+      "lon": -122.429534
+    },
+    "osm_way_392386723": {
+      "name": null,
+      "address": null,
+      "footprint_m2": 255.2,
+      "height_m": 4.8,
+      "eave_m": 3.3,
+      "lidar": true,
+      "style": {
+        "walls": {
+          "color": "#d9cdb8",
+          "material": "wood"
+        },
+        "base": {
+          "height_m": 0.4,
+          "color": "#7a7064"
+        },
+        "cornice": {
+          "height_m": 0.3,
+          "color": "#f4eee0"
+        },
+        "windows": {
+          "type": "punched",
+          "width_m": 1.1,
+          "height_m": 1.3,
+          "spacing_m": 3.2,
+          "sill_m": 0.9,
+          "color": "#46606e",
+          "frame": "#f4eee0"
+        },
+        "floors": 1,
+        "floor_height_m": 3.2939998474121097,
+        "roof": {
+          "shape": "hip",
+          "color": "#a87056",
+          "pitch_deg": 12.593934556000104,
+          "overhang_m": 0.8
+        },
+        "note": "Cottage with beige clapboard and a rust-brown hipped roof."
+      },
+      "target": false,
+      "lat": 37.462767,
+      "lon": -122.429163
+    }
+  },
+  "tree_index": [
+    [
+      0,
+      412,
+      -12.5,
+      -110.0
+    ],
+    [
+      412,
+      332,
+      -7.0,
+      -110.0
+    ],
+    [
+      744,
+      252,
+      100.0,
+      -109.0
+    ],
+    [
+      996,
+      412,
+      -27.5,
+      -108.0
+    ],
+    [
+      1408,
+      252,
+      -35.0,
+      -107.0
+    ],
+    [
+      1660,
+      412,
+      -42.5,
+      -106.5
+    ],
+    [
+      2072,
+      412,
+      100.0,
+      -104.5
+    ],
+    [
+      2484,
+      252,
+      48.5,
+      -102.0
+    ],
+    [
+      2736,
+      412,
+      13.5,
+      -98.5
+    ],
+    [
+      3148,
+      252,
+      -110.0,
+      -91.5
+    ],
+    [
+      3400,
+      332,
+      14.5,
+      -89.5
+    ],
+    [
+      3732,
+      332,
+      -109.0,
+      -87.5
+    ],
+    [
+      4064,
+      332,
+      -2.0,
+      -87.5
+    ],
+    [
+      4396,
+      412,
+      -104.5,
+      -80.0
+    ],
+    [
+      4808,
+      412,
+      -99.5,
+      -80.0
+    ],
+    [
+      5220,
+      252,
+      -64.5,
+      -77.5
+    ],
+    [
+      5472,
+      252,
+      -83.5,
+      -73.0
+    ],
+    [
+      5724,
+      332,
+      26.5,
+      -62.5
+    ],
+    [
+      6056,
+      412,
+      59.5,
+      -62.5
+    ],
+    [
+      6468,
+      252,
+      68.5,
+      -59.0
+    ],
+    [
+      6720,
+      412,
+      -10.0,
+      -58.0
+    ],
+    [
+      7132,
+      332,
+      -24.5,
+      -55.5
+    ],
+    [
+      7464,
+      252,
+      72.5,
+      -54.0
+    ],
+    [
+      7716,
+      252,
+      105.5,
+      -52.5
+    ],
+    [
+      7968,
+      412,
+      -49.5,
+      -51.0
+    ],
+    [
+      8380,
+      412,
+      61.5,
+      -51.0
+    ],
+    [
+      8792,
+      332,
+      -36.5,
+      -49.5
+    ],
+    [
+      9124,
+      332,
+      67.5,
+      -49.5
+    ],
+    [
+      9456,
+      332,
+      72.0,
+      -49.5
+    ],
+    [
+      9788,
+      412,
+      -60.5,
+      -48.5
+    ],
+    [
+      10200,
+      252,
+      104.0,
+      -40.0
+    ],
+    [
+      10452,
+      332,
+      19.5,
+      -39.5
+    ],
+    [
+      10784,
+      412,
+      4.0,
+      -36.5
+    ],
+    [
+      11196,
+      252,
+      84.5,
+      -36.5
+    ],
+    [
+      11448,
+      252,
+      105.0,
+      -32.5
+    ],
+    [
+      11700,
+      252,
+      85.5,
+      -32.0
+    ],
+    [
+      11952,
+      412,
+      -28.0,
+      -31.5
+    ],
+    [
+      12364,
+      252,
+      -1.0,
+      -31.5
+    ],
+    [
+      12616,
+      412,
+      3.5,
+      -31.0
+    ],
+    [
+      13028,
+      332,
+      19.5,
+      -29.0
+    ],
+    [
+      13360,
+      412,
+      20.5,
+      -25.0
+    ],
+    [
+      13772,
+      412,
+      21.5,
+      -22.5
+    ],
+    [
+      14184,
+      332,
+      6.0,
+      -20.0
+    ],
+    [
+      14516,
+      252,
+      21.5,
+      -19.0
+    ],
+    [
+      14768,
+      412,
+      106.5,
+      -18.5
+    ],
+    [
+      15180,
+      252,
+      -29.0,
+      -18.0
+    ],
+    [
+      15432,
+      412,
+      65.0,
+      -17.0
+    ],
+    [
+      15844,
+      252,
+      -56.0,
+      -15.0
+    ],
+    [
+      16096,
+      332,
+      -34.0,
+      -15.0
+    ],
+    [
+      16428,
+      412,
+      110.0,
+      -14.0
+    ],
+    [
+      16840,
+      252,
+      -110.0,
+      -13.5
+    ],
+    [
+      17092,
+      252,
+      53.0,
+      -11.5
+    ],
+    [
+      17344,
+      412,
+      -27.0,
+      -11.0
+    ],
+    [
+      17756,
+      412,
+      23.0,
+      -11.0
+    ],
+    [
+      18168,
+      412,
+      -80.0,
+      -10.5
+    ],
+    [
+      18580,
+      412,
+      7.5,
+      -9.5
+    ],
+    [
+      18992,
+      252,
+      -26.0,
+      -7.5
+    ],
+    [
+      19244,
+      412,
+      -38.0,
+      -5.0
+    ],
+    [
+      19656,
+      332,
+      6.5,
+      -3.5
+    ],
+    [
+      19988,
+      332,
+      58.0,
+      0.0
+    ],
+    [
+      20320,
+      412,
+      9.5,
+      1.0
+    ],
+    [
+      20732,
+      252,
+      -109.5,
+      1.5
+    ],
+    [
+      20984,
+      332,
+      -98.5,
+      2.5
+    ],
+    [
+      21316,
+      252,
+      -102.0,
+      3.0
+    ],
+    [
+      21568,
+      252,
+      -31.5,
+      3.0
+    ],
+    [
+      21820,
+      412,
+      25.0,
+      3.0
+    ],
+    [
+      22232,
+      252,
+      -31.0,
+      6.5
+    ],
+    [
+      22484,
+      332,
+      31.0,
+      6.5
+    ],
+    [
+      22816,
+      412,
+      -80.5,
+      7.5
+    ],
+    [
+      23228,
+      252,
+      -105.5,
+      9.5
+    ],
+    [
+      23480,
+      252,
+      29.5,
+      11.5
+    ],
+    [
+      23732,
+      332,
+      10.5,
+      14.0
+    ],
+    [
+      24064,
+      412,
+      -93.5,
+      16.0
+    ],
+    [
+      24476,
+      412,
+      -108.0,
+      16.5
+    ],
+    [
+      24888,
+      252,
+      -105.0,
+      22.5
+    ],
+    [
+      25140,
+      412,
+      11.0,
+      23.5
+    ],
+    [
+      25552,
+      252,
+      8.0,
+      27.5
+    ],
+    [
+      25804,
+      332,
+      78.5,
+      29.5
+    ],
+    [
+      26136,
+      332,
+      58.0,
+      32.0
+    ],
+    [
+      26468,
+      252,
+      64.5,
+      32.0
+    ],
+    [
+      26720,
+      332,
+      71.5,
+      32.0
+    ],
+    [
+      27052,
+      252,
+      -54.5,
+      33.5
+    ],
+    [
+      27304,
+      332,
+      52.5,
+      34.0
+    ],
+    [
+      27636,
+      412,
+      40.0,
+      34.5
+    ],
+    [
+      28048,
+      252,
+      46.5,
+      34.5
+    ],
+    [
+      28300,
+      252,
+      33.5,
+      35.0
+    ],
+    [
+      28552,
+      412,
+      -54.0,
+      36.0
+    ],
+    [
+      28964,
+      332,
+      -0.5,
+      38.5
+    ],
+    [
+      29296,
+      332,
+      -8.0,
+      39.5
+    ],
+    [
+      29628,
+      412,
+      -49.5,
+      45.0
+    ],
+    [
+      30040,
+      412,
+      75.5,
+      47.5
+    ],
+    [
+      30452,
+      252,
+      85.0,
+      48.5
+    ],
+    [
+      30704,
+      252,
+      94.0,
+      48.5
+    ],
+    [
+      30956,
+      412,
+      -110.0,
+      52.0
+    ],
+    [
+      31368,
+      252,
+      6.0,
+      53.5
+    ],
+    [
+      31620,
+      412,
+      110.0,
+      55.0
+    ],
+    [
+      32032,
+      332,
+      96.0,
+      55.5
+    ],
+    [
+      32364,
+      412,
+      -11.5,
+      56.0
+    ],
+    [
+      32776,
+      412,
+      84.5,
+      57.0
+    ],
+    [
+      33188,
+      412,
+      -21.5,
+      58.0
+    ],
+    [
+      33600,
+      252,
+      77.0,
+      60.5
+    ],
+    [
+      33852,
+      332,
+      -48.0,
+      61.0
+    ],
+    [
+      34184,
+      332,
+      16.5,
+      66.0
+    ],
+    [
+      34516,
+      332,
+      -82.0,
+      66.5
+    ],
+    [
+      34848,
+      252,
+      -73.5,
+      67.0
+    ],
+    [
+      35100,
+      332,
+      -88.5,
+      68.5
+    ],
+    [
+      35432,
+      252,
+      -98.0,
+      69.5
+    ],
+    [
+      35684,
+      332,
+      16.5,
+      70.5
+    ],
+    [
+      36016,
+      332,
+      -69.5,
+      71.5
+    ],
+    [
+      36348,
+      252,
+      33.0,
+      76.0
+    ],
+    [
+      36600,
+      252,
+      33.5,
+      81.5
+    ],
+    [
+      36852,
+      332,
+      63.5,
+      82.0
+    ],
+    [
+      37184,
+      412,
+      -67.0,
+      84.0
+    ],
+    [
+      37596,
+      252,
+      18.0,
+      84.5
+    ],
+    [
+      37848,
+      412,
+      98.0,
+      85.5
+    ],
+    [
+      38260,
+      412,
+      35.0,
+      90.0
+    ],
+    [
+      38672,
+      412,
+      -66.5,
+      92.0
+    ],
+    [
+      39084,
+      252,
+      20.0,
+      92.0
+    ],
+    [
+      39336,
+      412,
+      97.5,
+      93.0
+    ],
+    [
+      39748,
+      412,
+      35.0,
+      96.5
+    ],
+    [
+      40160,
+      332,
+      -76.5,
+      99.0
+    ],
+    [
+      40492,
+      412,
+      -83.0,
+      99.5
+    ],
+    [
+      40904,
+      412,
+      20.0,
+      101.5
+    ],
+    [
+      41316,
+      332,
+      -67.0,
+      105.0
+    ],
+    [
+      41648,
+      252,
+      -10.5,
+      105.5
+    ],
+    [
+      41900,
+      332,
+      -18.0,
+      106.5
+    ],
+    [
+      42232,
+      332,
+      80.5,
+      106.5
+    ],
+    [
+      42564,
+      332,
+      -26.5,
+      107.5
+    ],
+    [
+      42896,
+      252,
+      99.5,
+      107.5
+    ],
+    [
+      43148,
+      332,
+      -33.0,
+      109.0
+    ],
+    [
+      43480,
+      332,
+      -93.5,
+      110.0
+    ],
+    [
+      43812,
+      252,
+      21.5,
+      110.0
+    ],
+    [
+      44064,
+      412,
+      72.5,
+      110.0
+    ],
+    [
+      44476,
+      332,
+      80.5,
+      110.0
+    ]
+  ],
+  "trees": {
+    "broadleaf": 134,
+    "conifer": 0,
+    "palm": 0
+  },
+  "prop_index": [
+    [
+      0,
+      10,
+      4.81,
+      26.41
+    ],
+    [
+      10,
+      20,
+      14.51,
+      -80.79
+    ]
+  ],
+  "props": {
+    "fountain": 1,
+    "busstop": 1
+  },
+  "lights": []
+}

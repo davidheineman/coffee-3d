@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>latlon2mesh viewer</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #9fb8cf; font-family: system-ui, sans-serif; }
+    .panel {
+      position: absolute; padding: 10px 14px; background: rgba(255, 255, 255, 0.9); border-radius: 8px;
+      font-size: 13px; line-height: 1.45; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    #info { top: 12px; left: 12px; max-width: 340px; pointer-events: none; }
+    #info h1 { font-size: 15px; margin: 0 0 4px; }
+    #controls { top: 12px; right: 12px; min-width: 190px; }
+    #controls label { display: block; cursor: pointer; user-select: none; }
+    #controls .row { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
+    #controls input[type=range] { flex: 1; }
+    #credits { bottom: 8px; left: 12px; padding: 4px 10px; font-size: 11px; color: #556; }
+    .muted { color: #667; }
+    button { font: inherit; font-size: 12px; padding: 1px 8px; cursor: pointer; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="info" class="panel">Loading…</div>
+  <div id="controls" class="panel">
+    <div id="layers"></div>
+    <div class="row"><span id="clock" style="width:44px">--:--</span>
+      <input id="time" type="range" min="0" max="1439" step="1"><button id="now">now</button></div>
+  </div>
+  <div id="credits" class="panel"></div>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { Sky } from 'three/addons/objects/Sky.js';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+    import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+    import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+    const sceneName = new URLSearchParams(location.search).get('scene') ?? 'gates';
+    const info = document.getElementById('info');
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    document.body.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0xbfd0dd, 350, 1200);
+    const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.5, 6000);
+    camera.position.set(-140, 110, 170);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.maxPolarAngle = Math.PI / 2 - 0.04;
+
+    // --- sky, sun, stars
+    const sky = new Sky();
+    sky.scale.setScalar(4500);
+    Object.assign(sky.material.uniforms.turbidity, { value: 4 });
+    sky.material.uniforms.rayleigh.value = 1.2;
+    sky.material.uniforms.mieCoefficient.value = 0.004;
+    sky.material.uniforms.mieDirectionalG.value = 0.8;
+    scene.add(sky);
+
+    const hemi = new THREE.HemisphereLight(0xdde8ff, 0x6f7a62, 1.2);
+    scene.add(hemi);
+    const sun = new THREE.DirectionalLight(0xfff1dc, 3);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(4096, 4096);
+    sun.shadow.bias = -0.0003;
+    sun.shadow.normalBias = 0.5;
+    Object.assign(sun.shadow.camera, { left: -230, right: 230, top: 230, bottom: -230, near: 1, far: 1400 });
+    scene.add(sun, sun.target);
+
+    const starGeo = new THREE.BufferGeometry();
+    const starPos = [];
+    for (let i = 0; i < 2500; i++) {
+      const v = new THREE.Vector3().randomDirection();
+      if (v.y < 0.05) continue;
+      starPos.push(...v.multiplyScalar(4000).toArray());
+    }
+    starGeo.setAttribute('position', new THREE.Float32BufferAttribute(starPos, 3));
+    const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 2, sizeAttenuation: false, transparent: true, fog: false }));
+    scene.add(stars);
+
+    // --- load scene
+    const [gltf, meta] = await Promise.all([
+      new GLTFLoader().loadAsync(`${sceneName}.glb`),
+      fetch(`${sceneName}.json`, { cache: 'no-cache' }).then((r) => r.json()),
+    ]);
+    const layers = { buildings: [], trees: [], props: [], terrain: [] };
+    const buildings = new Map();
+    const meshes = [];
+    const glowMaterials = new Set();
+    gltf.scene.updateMatrixWorld(true);
+    gltf.scene.traverse((obj) => {
+      if (!obj.isMesh) return;
+      const name = obj.name || obj.parent?.name || '';
+      obj.castShadow = name !== 'terrain';
+      obj.receiveShadow = true;
+      meshes.push(obj);
+      if (obj.material.emissiveMap) {
+        obj.material = obj.material.clone();
+        glowMaterials.add(obj.material);
+      }
+      if (obj.material.map && obj.material.name === 'palette') {
+        // Palette swatches: sample exactly, never blend neighbouring colours.
+        obj.material.map.magFilter = obj.material.map.minFilter = THREE.NearestFilter;
+        obj.material.map.generateMipmaps = false;
+      }
+      if (name.startsWith('osm_')) {
+        obj.userData.id = name;
+        obj.userData.base = obj.material.color.clone();
+        buildings.set(name, obj);
+        layers.buildings.push(obj);
+      } else if (name in layers) {
+        layers[name].push(obj);
+      }
+    });
+    scene.add(gltf.scene);
+
+    const skirt = new THREE.Mesh(new THREE.CircleGeometry(4000, 64), new THREE.MeshStandardMaterial({ color: 0xa8ad8c, roughness: 1 }));
+    skirt.rotation.x = -Math.PI / 2;
+    skirt.position.y = (meta.terrain?.min ?? 0) - 0.4;
+    skirt.receiveShadow = true;
+    scene.add(skirt);
+
+    const targetId = Object.keys(meta.buildings).find((id) => meta.buildings[id].target);
+    if (buildings.has(targetId)) {
+      controls.target.copy(new THREE.Box3().setFromObject(buildings.get(targetId)).getCenter(new THREE.Vector3()));
+    }
+
+    // --- post-processing: ambient occlusion and (night-time) bloom
+    const composer = new EffectComposer(renderer);
+    composer.addPass(new RenderPass(scene, camera));
+    const gtao = new GTAOPass(scene, camera, innerWidth, innerHeight);
+    gtao.updateGtaoMaterial({ radius: 2.5, distanceExponent: 1.5, thickness: 1.5, scale: 1.0 });
+    gtao.blendIntensity = 0.6;
+    // Off by default: flat-shaded meshes without normals give GTAO a uniform darkening.
+    if (new URLSearchParams(location.search).get('ao') === '1') composer.addPass(gtao);
+    const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.0, 0.5, 0.75);
+    composer.addPass(bloom);
+    composer.addPass(new OutputPass());
+
+    // --- time of day
+    const { lat, lon } = meta.center;
+    function sunPosition(date) {
+      // NOAA-style approximation; returns { azimuth (from north, clockwise), elevation } in radians.
+      const rad = Math.PI / 180;
+      const d = date / 86400000 - 10957.5; // days since J2000
+      const g = (357.529 + 0.98560028 * d) * rad;
+      const q = 280.459 + 0.98564736 * d;
+      const L = (q + 1.915 * Math.sin(g) + 0.020 * Math.sin(2 * g)) * rad;
+      const e = (23.439 - 0.00000036 * d) * rad;
+      const ra = Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L));
+      const dec = Math.asin(Math.sin(e) * Math.sin(L));
+      const gmst = (18.697374558 + 24.06570982441908 * d) % 24;
+      const ha = ((gmst * 15 + lon) * rad) - ra;
+      const phi = lat * rad;
+      const elevation = Math.asin(Math.sin(phi) * Math.sin(dec) + Math.cos(phi) * Math.cos(dec) * Math.cos(ha));
+      const azimuth = Math.atan2(-Math.sin(ha), Math.tan(dec) * Math.cos(phi) - Math.sin(phi) * Math.cos(ha));
+      return { azimuth, elevation };
+    }
+
+    const clock = document.getElementById('clock');
+    const slider = document.getElementById('time');
+    const today = new Date();
+    function setTime(minutes) {
+      const date = new Date(today);
+      date.setHours(0, minutes, 0, 0);
+      clock.textContent = date.toTimeString().slice(0, 5);
+      const { azimuth, elevation } = sunPosition(date);
+      // Scene axes: +x east, +y up, -z north.
+      const dir = new THREE.Vector3(Math.sin(azimuth) * Math.cos(elevation), Math.sin(elevation), -Math.cos(azimuth) * Math.cos(elevation));
+      sky.material.uniforms.sunPosition.value.copy(dir);
+      const day = THREE.MathUtils.smoothstep(elevation, -0.1, 0.12);
+      const golden = 1 - THREE.MathUtils.smoothstep(elevation, 0.02, 0.22);
+      sun.position.copy(controls.target).addScaledVector(dir, 600);
+      sun.target.position.copy(controls.target);
+      sun.intensity = 3.2 * THREE.MathUtils.smoothstep(elevation, -0.02, 0.15);
+      sun.color.setRGB(1, 0.93 - 0.25 * golden, 0.84 - 0.45 * golden);
+      hemi.intensity = 0.4 + 1.35 * day;
+      hemi.color.setRGB(0.55 + 0.32 * day, 0.62 + 0.29 * day, 0.85 + 0.15 * day);
+      hemi.groundColor.setRGB(0.12 + 0.32 * day, 0.13 + 0.35 * day, 0.16 + 0.24 * day);
+      renderer.toneMappingExposure = 0.55 + 0.45 * day;
+      sky.visible = day > 0.02;
+      scene.background = new THREE.Color().setRGB(0.02, 0.03, 0.07);
+      scene.fog.color.setRGB(0.04 + 0.7 * day, 0.05 + 0.76 * day, 0.1 + 0.77 * day);
+      stars.material.opacity = 1 - day;
+      const night = 1 - day;
+      for (const m of glowMaterials) m.emissiveIntensity = 0.05 + 2.2 * night;
+      bloom.strength = 0.9 * night;
+      skirt.material.color.setRGB(0.66 * (0.25 + 0.75 * day), 0.68 * (0.25 + 0.75 * day), 0.55 * (0.25 + 0.75 * day));
+    }
+    const nowMinutes = () => today.getHours() * 60 + today.getMinutes();
+    const startHour = new URLSearchParams(location.search).get('hour');
+    slider.value = startHour !== null ? Math.round(parseFloat(startHour) * 60) : nowMinutes();
+    setTime(+slider.value);
+    slider.addEventListener('input', () => setTime(+slider.value));
+    document.getElementById('now').addEventListener('click', () => { slider.value = nowMinutes(); setTime(+slider.value); });
+
+    // --- UI
+    const layersEl = document.getElementById('layers');
+    const counts = {
+      buildings: buildings.size,
+      trees: Object.values(meta.trees ?? {}).reduce((a, b) => a + b, 0),
+      props: Object.values(meta.props ?? {}).reduce((a, b) => a + b, 0),
+    };
+    for (const [layer, objs] of Object.entries(layers)) {
+      if (!objs.length) continue;
+      const label = document.createElement('label');
+      label.innerHTML = `<input type="checkbox" checked> ${layer[0].toUpperCase() + layer.slice(1)}${counts[layer] ? ` (${counts[layer]})` : ''}`;
+      label.querySelector('input').addEventListener('change', (e) => objs.forEach((o) => (o.visible = e.target.checked)));
+      layersEl.appendChild(label);
+    }
+    document.getElementById('credits').textContent = `Data: ${meta.sources.join(' · ')}`;
+
+    const describe = (b) => {
+      if (!b) return '';
+      const s = b.style ?? {};
+      const roof = s.roof?.shape?.replace('_', ' ') ?? '?';
+      return `<h1>${b.name ?? 'Unnamed building'}</h1>
+        ${b.address ? `<div>${b.address}</div>` : ''}
+        <div class="muted">${b.height_m} m tall, eaves ${b.eave_m} m${b.lidar ? ' (LiDAR)' : ' (OSM estimate)'} · ${s.floors ?? '?'} floors</div>
+        <div class="muted">${roof} roof · ${s.walls?.material ?? ''} walls · ${s.windows?.type ?? ''} windows</div>
+        ${s.note ? `<div class="muted"><i>${s.note}</i></div>` : ''}`;
+    };
+    const t = meta.trees ?? {};
+    const defaultInfo = `${describe(meta.buildings[targetId])}
+      <div class="muted" style="margin-top:6px">${counts.buildings} buildings · ${t.broadleaf ?? 0} trees, ${t.palm ?? 0} palms
+        · drag to orbit, right-drag to pan, scroll to zoom</div>`;
+    info.innerHTML = defaultInfo;
+
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let hovered = null;
+    renderer.domElement.addEventListener('pointermove', (e) => {
+      pointer.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+      raycaster.setFromCamera(pointer, camera);
+      const hit = raycaster.intersectObjects(meshes, false).find((h) => h.object.visible)?.object.userData.id ?? null;
+      if (hit === hovered) return;
+      if (hovered) buildings.get(hovered).material.color.copy(buildings.get(hovered).userData.base);
+      hovered = hit;
+      if (hovered) {
+        const m = buildings.get(hovered);
+        if (!m.userData.cloned) { m.material = m.material.clone(); m.userData.cloned = true; glowMaterials.add(m.material); }
+        m.material.color.copy(m.userData.base).multiplyScalar(1.12);
+      }
+      info.innerHTML = hovered ? describe(meta.buildings[hovered]) : defaultInfo;
+    });
+
+    addEventListener('resize', () => {
+      camera.aspect = innerWidth / innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(innerWidth, innerHeight);
+      composer.setSize(innerWidth, innerHeight);
+    });
+    renderer.setAnimationLoop(() => {
+      controls.update();
+      composer.render();
+    });
+  </script>
+</body>
+</html>
