@@ -6,6 +6,10 @@ body { background: radial-gradient(ellipse at 50% 30%, #fbf3e6 0%, #efdcc4 55%, 
   box-shadow: 0 1px 4px rgba(60, 30, 10, 0.15); pointer-events: none; transition: transform 0.2s, background 0.2s;
 }
 .tag.hot { background: #fffaf2; transform: scale(1.08); }
+@media (max-width: 700px) {
+  .tag { font-size: 8px; padding: 2px 6px; letter-spacing: 0.06em; }
+  #card { width: auto; left: 12px; right: 12px; top: 12px; }
+}
 #card {
   position: absolute; top: 18px; right: 18px; width: 240px; padding: 16px 18px; border-radius: 14px;
   background: rgba(255, 250, 242, 0.95); box-shadow: 0 6px 24px rgba(60, 30, 10, 0.2); color: #4a2f1e;
